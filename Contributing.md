@@ -6,6 +6,7 @@ If you are submitting a pull request for OpenRW:
 2. Submit unrelated changes in different pull requests.
 3. If you aren't ready to merge your changes but are looking for feedback, include "[not ready]" in the title.
 4. Changes in behaviour should be shown to match the behaviour in the original game, if applicable.
+5. Ensure that the test suite still passes after your change, updating tests if required.
 
 ## Guidelines
 ### What will be accepted
@@ -16,4 +17,8 @@ If you are submitting a pull request for OpenRW:
 ### What will not be accepted
 * Changes where the ownership of the code is in question.
 * Changes to support non-GTA titles.
+
+## Evaluating pull requests
+
+When a pull request is submitted, two members of the organisation must vote to accept a pull request.
 
