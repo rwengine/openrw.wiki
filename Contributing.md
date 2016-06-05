@@ -20,5 +20,5 @@ If you are submitting a pull request for OpenRW:
 
 ## Evaluating pull requests
 
-When a pull request is submitted, two members of the organisation must vote to accept a pull request.
+When a pull request is submitted, at least two members of the organisation should have reviewed the changes before merging.
 
