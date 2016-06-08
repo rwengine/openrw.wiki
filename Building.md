@@ -3,7 +3,7 @@
 ## Linux
 ### Ubuntu
 ```
-apt-get install libbullet-dev libsfml-dev libmad0-dev libglm-dev libsndfile-dev
+apt-get install libbullet-dev libsfml-dev libmad0-dev libglm-dev libsndfile-dev libopenal*
 ```
 
 
