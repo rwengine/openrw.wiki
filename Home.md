@@ -4,4 +4,4 @@ Welcome to the openrw wiki!
 IRC: \#openrw @ freenode
 
 # Media
-Some old screenshots and videos can be found on [[Old Stuff]].
+Some old screenshots and videos can be found on the [[Media]] page.
