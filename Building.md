@@ -10,7 +10,12 @@ sudo apt install libbullet-dev libsfml-dev libmad0-dev libglm-dev libsndfile-dev
 ## Mac OS
 Mac users should install Xcode and those packages from Homebrew:
 ```
-brew install cmake boost bullet glm libsndfile mad openal-soft sfml
+brew install cmake bullet glm libsndfile mad openal-soft sdl2
+```
+
+OpenAL requires linking:
+```
+brew link --force openal-soft
 ```
 
 # Build
