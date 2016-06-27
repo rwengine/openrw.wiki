@@ -2,9 +2,9 @@
 If you would like to contribute to OpenRW, there are a few ways to help out.
 
 ## Write code. Fix Issues.
-There are many open issues for bugs, enhancements and others. Tackling these tasks help get OpenRW closer to the goal of a 1.0 release.
+There are many open issues for [bugs](https://github.com/rwengine/openrw/labels/bug), [enhancements](https://github.com/rwengine/openrw/labels/enhancement) and others. Tackling these tasks help get OpenRW closer to the goal of a 1.0 release.
 
-## Document the required behaviour
+## Document behaviour
 Some of the complex behaviour is not known. If you would like to help others make implementing OpenRW easier and more correct, please check out the issues tagged with [behaviour](https://github.com/rwengine/openrw/labels/behaviour). These issues document what behaviours need investigate to improve the implementation of OpenRW.
 
 # Guidelines
