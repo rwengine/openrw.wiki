@@ -23,6 +23,10 @@ This has been [partially done](https://docs.google.com/spreadsheets/d/1xecNKfEIy
 - [ ] Implement police for each wanted level
 - [ ] Implement all related script functions
 
+## Objects
+
+- [ ] Time-restricted models not working
+
 ## Particle systems
 
 - [ ] We don't currently implement any particle systems which will be necessary for a lot of ingame effects
