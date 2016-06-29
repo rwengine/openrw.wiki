@@ -98,7 +98,7 @@ Billboards are currently stretched when viewed from the top
 
 ## ifstream Usage
 
-- [ ] Fix all text-mode usages
+- [x] Fix all text-mode usages
 - [ ] _long term_: determine how to handle packaged & unpackaged files
 
 ## TXD/DFF Loading
