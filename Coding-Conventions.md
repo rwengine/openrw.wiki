@@ -18,6 +18,10 @@ The following style should be used in OpenRW source code:
 * class members should be prefixed with ``m_``. e.g.:
   * ``m_health``
   * ``m_finalCountdown``
+* Use camelCase for member functions.
+* Constants and magic numbers should be prefixed with ``k``. e.g.:
+  * ``kDefaultHealth``
+  * ``kDefaultBindings``
 
 ### Asserts & Debugging
 * use RW_UNIMPLEMENTED macro in ``rw/defines.hpp``
