@@ -5,11 +5,8 @@ There are many tools within OpenRW geared to helping development of features or 
 ## Test Mode
 The test mode, accessible from the main menu or using the ``--test`` option spawns the player in the map with access to some weapons and vehicles, without running the game script. This can be useful for testing some non-script related functionality such as AI behaviour, vehicle dynamics, collision detection, or world rendering.
 
-## RWViewer
-The RWViewer application is a Qt GUI program for inspecting the game's data files. It currently supports viewing object information, some models, loading and playing animations, as well as viewing map files. More work is needed on this tool to make it usable as a useful tool for both debugging. Missing features include: a file picker for viewing arbitrary files, a texture viewer, more detailed object information.
-
 ## Developer Menu
-There is a developer menu, accessible in-game via the ``m`` key. This menu provides quick access to useful locations in the world, many vehicles, pedestrian followers and weapons.
+There is a developer menu, accessible in-game via <kbd>m</kbd>. This menu provides quick access to useful locations in the world, many vehicles, pedestrian followers and weapons. Pressing <kbd>f</kbd> in the menu will enable a free-look camera controllable via <kbd>w</kbd><kbd>a</kbd><kbd>s</kbd><kbd>d</kbd> and <kbd>Shift</kbd>.
 
 ## Debugging views
 There are debug views accessible via the function keys that will present the game data in-world.
@@ -19,3 +16,7 @@ There are debug views accessible via the function keys that will present the gam
 
 ## Script tracer
 When investigating a script issue it is useful to see the opcodes the game executes. Configuring the game with the ``ENABLE_SCRIPT_DEBUG=1`` option will print out each opcode as it is executed, the thread executing it, the program counter, conditional flag and the argument values. Output can be limited to a single thread by setting the environment variable ``OPENRW_DEBUG_THREAD`` to the name of the thread.
+
+## RWViewer
+The RWViewer application is a Qt GUI program for inspecting the game's data files. It currently supports viewing object information, some models, loading and playing animations, as well as viewing map files. More work is needed on this tool to make it usable as a useful tool for both debugging. Missing features include: a file picker for viewing arbitrary files, a texture viewer, more detailed object information.
+
