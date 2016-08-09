@@ -18,7 +18,7 @@ invert_y=0                                 ; Invert camera Y
 Eventually the game will write this for you, but currently it must be done by
 hand.
 
-The `path` must point to the directory where "gta3.exe" is located. This can either be an existing installation of the game or you can [extract your game disk](https://github.com/rwengine/openrw/wiki/Extracting_Game_Disk)
+The `path` must point to the directory where "gta3.exe" is located. This must be an existing installation of the game. See [this guide to find out how to extract the necessary data from your game discs](https://github.com/rwengine/openrw/wiki/Preparing-the-game-data) if you don't have an existing installation.
 
 * Options:
     * -w **n**, -h **n** sets initial window size
