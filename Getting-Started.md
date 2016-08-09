@@ -36,3 +36,6 @@ The `path` must point to the directory where "gta3.exe" is located. This must be
 This is a Qt tool for opening the game data. It currently supports  looking at
 objects and their models, and a primitive world viewer. It needs more work to
 be useful for looking inside archives and viewing textures.
+
+# Editing OpenRW
+If you would like to contribute features or fixes to OpenRW, please read the [Contributing](../Contributing) and [Development](../Development) pages for more information.
