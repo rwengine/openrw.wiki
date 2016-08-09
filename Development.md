@@ -10,9 +10,9 @@ There is a developer menu, accessible in-game via <kbd>m</kbd>. This menu provid
 
 ## Debugging views
 There are debug views accessible via the function keys that will present the game data in-world.
-* ``F1`` General statistics and state
-* ``F2`` Show AI paths, garage bounds, and vehicle spawner locations.
-* ``F3`` Render physics objects.
+* <kbd>F1</kbd> General statistics and state
+* <kbd>F2</kbd> Show AI paths, garage bounds, and vehicle spawner locations.
+* <kbd>F3</kbd> Render physics objects.
 
 ## Script tracer
 When investigating a script issue it is useful to see the opcodes the game executes. Configuring the game with the ``ENABLE_SCRIPT_DEBUG=1`` option will print out each opcode as it is executed, the thread executing it, the program counter, conditional flag and the argument values. Output can be limited to a single thread by setting the environment variable ``OPENRW_DEBUG_THREAD`` to the name of the thread.
