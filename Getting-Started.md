@@ -38,4 +38,4 @@ objects and their models, and a primitive world viewer. It needs more work to
 be useful for looking inside archives and viewing textures.
 
 # Editing OpenRW
-If you would like to contribute features or fixes to OpenRW, please read the [Contributing](../Contributing) and [Development](../Development) pages for more information.
+If you would like to contribute features or fixes to OpenRW, please read the [Contributing](Contributing) and [Development](Development) pages for more information.
