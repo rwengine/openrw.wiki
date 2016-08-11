@@ -1,4 +1,6 @@
-The following style should be used in OpenRW source code:
+The current code base has inconsistent style.
+
+New source code should follow this style, unless something is not mentioned in which case the [Google C++ style](https://google.github.io/styleguide/cppguide.html) should be used.
 
 ### Style
 * 1 tab per indent
