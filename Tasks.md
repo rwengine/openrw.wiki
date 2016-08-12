@@ -102,20 +102,6 @@ We are currently not able to save the game from OpenRW and there are remaining p
 - [ ] Running while shooting
 - [ ] Third-person camera bullet shooting weapons
 
-## Text rendering
-
-(Contact @JayFoxRox for more information!)
-- [ ] We need clean screenshots of all ingame text locations at 640x480 resolution (with widescreen, without, and maybe also higher resolutions later) from various platforms
-- Either read the font data from the screenshots OR dump from binary / memory:
-  - [ ] Used texture / font style
-  - [ ] Size
-  - [ ] Position
-  - [ ] Alignment
-  - [ ] Wrapmode
-  - [ ] Timing
-  - [ ] Allowed markup
-  - [ ] Priorities / behavior
-
 ## Tool to collect opcode information
 
 (Contact @JayFoxRox for more information!)
