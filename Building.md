@@ -18,6 +18,12 @@ OpenAL requires linking:
 brew link --force openal-soft
 ```
 
+## OpenBSD
+Only tested on -current
+```
+pkg_add cmake libmad libsndfile openal glm bullet sdl2 gcc-4.9
+```
+
 # Build
 Check out the repository, using git:
 ```
@@ -27,6 +33,14 @@ cd openrw-build
 cmake -DCMAKE_BUILD_TYPE=Release ../openrw
 make
 ```
+
+## OpenBSD
+On OpenBSD you will need to tell openrw to build using `egcc` and `eg++`:
+```
+export CC=egcc CXX=eg++ 
+```
+Then continue with the build steps above!
+
 ## Build options
 The default build configuration will only build rwgame. To build other components:
 * BUILD_TESTS — Build the test suite
