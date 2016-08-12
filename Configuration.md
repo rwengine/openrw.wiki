@@ -28,7 +28,7 @@ invert_y=0                                 ; Invert camera Y
 * `path`: The path must point to the directory where "gta3.exe" is located. This must be an existing installation of the game. See [this guide to find out how to extract the necessary data from your game discs](https://github.com/rwengine/openrw/wiki/Preparing-the-game-data) if you don't have an existing installation.
 
 * `language`: Typically available languages are: `american`, `french`, `german`, `italian` and `spanish`.
-The language file must exist in your games "text" folder. You must specify the name without the ".gxt" suffix.
+The language file must exist in your games `text` folder. You must specify the name without the `.gxt` suffix.
 
 ## `input`
 
