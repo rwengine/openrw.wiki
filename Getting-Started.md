@@ -11,6 +11,7 @@ the game will look for ``~/.config/OpenRW/openrw.ini``, which should look like:
 ```
 [game]
 path=/opt/games/Grand Theft Auto 3/        ; Game data path
+language=american                          ; Game language
 
 [input]
 invert_y=0                                 ; Invert camera Y
