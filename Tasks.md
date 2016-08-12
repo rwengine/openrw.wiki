@@ -33,7 +33,19 @@ This has been [partially done](https://docs.google.com/spreadsheets/d/1xecNKfEIy
 
 ## Fire
 
+Required: Scripted fire, Projectile Fire
+Optional: Burning peds, Temporarily burning Vehicles, Vehicle damage visible burning, Flamethrower fire (VC only? Did III have one?)
 - [ ] Document fire behaviour (scheduled tasks for burning characters / burn duration)
+
+## Explosions
+- [ ] Scripted explosions
+- [ ] Projectile explosions
+- [ ] Exploding vehicles
+
+## Race Checkpoints
+They [look like this](http://vignette4.wikia.nocookie.net/gtawiki/images/f/f9/Turismo4-GTAIII.png/revision/latest?cb=20150330151656).
+Race checkpoints are currently not drawn? This is probably very easy to add:
+We have to reverse engineer the color, texture name and orientation of the billboards (model name?). Race checkpoints also have to be integrated in the script module.
 
 ## Hardcoded special events
 
