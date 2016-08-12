@@ -24,12 +24,13 @@ The `path` must point to the directory where "gta3.exe" is located. This must be
     * -w **n**, -h **n** sets initial window size
     * --newgame starts a new game automatically
 * Controls:
-    * W/A/S/D: Move
-    * Shift: Sprint
-    * Space: Jump
-    * F: Enter/Exit Vehicle
+    * <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>: Move
+    * <kbd>Shift</kbd>: Sprint
+    * <kbd>Space</kbd>: Jump
+    * <kbd>F</kbd>: Enter/Exit Vehicle
     * Mouse Wheel: Cycle weapons
     * Mouse 1: Fire Weapon
+    * *For more debug controls see [Development](https://github.com/rwengine/openrw/wiki/Development#developer-menu)*
 
 ## rwviewer
 
