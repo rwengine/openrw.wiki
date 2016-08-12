@@ -1,5 +1,3 @@
-# FAQ
-
 ## What's the Goal of OpenRW?
 To develop an open source implementation of Grand Theft Auto III that works on more operating systems, with better support for modern hardware.
 
