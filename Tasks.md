@@ -15,6 +15,24 @@ This has been [partially done](https://docs.google.com/spreadsheets/d/1xecNKfEIy
 - [ ] Fill in all data
 - [ ] Add all releases to the list
 
+## Cheats
+
+Note: JayFoxRox already has some C style pseudo-code for this for a lot of GTA3 cheats.
+SDL2 offers options to get a string of the last input text.
+
+## Use GXT Strings in OpenRW menu
+We currently use hardcoded strings. We should be using GXT strings so the menu is automaticly translated.
+http://public.sannybuilder.com/GXT/ for a list of GXT strings.
+
+## Radio-Stations and Sound-Effects
+
+- [ ] Play radio
+  - [ ] Allow switching radio station
+- [ ] Play vehicle motor sound effects
+- [ ] Play scripted sound effects
+- [ ] Play ped sound effects
+- [ ] Play audio from chase scene in intro
+
 ## Chaos level / Wanted level
 
 - [ ] Implement chaos level
@@ -66,6 +84,23 @@ We have to reverse engineer the color, texture name and orientation of the billb
 ## 2DFX system
 
 - [ ] Implement the 2D effects such as streetlight glow etc
+
+## Savegames
+We are currently not able to save the game from OpenRW and there are remaining problems with loading GTA3 Savegames.
+
+- [ ] Loading all savegames
+- [ ] Storing game progress to savegame
+
+## Shooting / Weapons
+
+- [ ] Projectiles (Grenaded / Molotov)
+- [ ] Flamethrower
+- [ ] Rocketlauncher
+- [ ] First Person Weapons / Mode
+- [ ] Melee weapons
+- [ ] Fistfighting
+- [ ] Running while shooting
+- [ ] Third-person camera bullet shooting weapons
 
 ## Text rendering
 
