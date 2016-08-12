@@ -49,6 +49,6 @@ make
 
 ## Build options
 The default build configuration will only build rwgame. To build other components:
-* BUILD_TESTS — Build the test suite
-* BUILD_VIEWER — Build the Qt GUI for viewing data
-* BUILD_SCRIPT_TOOL — Build the script disassembler
+* `BUILD_TESTS` — Build the test suite
+* `BUILD_VIEWER` — Build the Qt GUI for viewing data
+* `BUILD_SCRIPT_TOOL` — Build the script disassembler
