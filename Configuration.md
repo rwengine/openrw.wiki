@@ -1,6 +1,10 @@
 # Configuration folder
 
-By default the game will look for ``~/.config/OpenRW/openrw.ini``.
+By default the game will look for the configuration file in the following directory:
+
+* Linux and BSD: ``~/.config/OpenRW/openrw.ini``
+* macOS ``~/Library/Preferences/OpenRW/openrw.ini``
+* Windows and anything else: `openrw.ini` in the current directory (usually where the rwgame executable is)
 
 # Configuration contents
 
