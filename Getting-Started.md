@@ -5,21 +5,7 @@ See [Building](https://github.com/rwengine/openrw/wiki/Building)
 
 ## rwgame
 
-This is the game binary. Before running the game a config file is needed, by default
-the game will look for ``~/.config/OpenRW/openrw.ini``, which should look like:
-
-```
-[game]
-path=/opt/games/Grand Theft Auto 3/        ; Game data path
-language=american                          ; Game language
-
-[input]
-invert_y=0                                 ; Invert camera Y
-```
-Eventually the game will write this for you, but currently it must be done by
-hand.
-
-The `path` must point to the directory where "gta3.exe" is located. This must be an existing installation of the game. See [this guide to find out how to extract the necessary data from your game discs](https://github.com/rwengine/openrw/wiki/Preparing-the-game-data) if you don't have an existing installation.
+This is the game binary. Before running the game a config file is needed, see [Configuration](https://github.com/rwengine/openrw/wiki/Configuration)
 
 * Options:
     * -w **n**, -h **n** sets initial window size
