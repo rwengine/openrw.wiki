@@ -10,14 +10,17 @@ unshield x data1.cab
 
 This will automaticly use data1.hdr and data2.cab, too.
 The installed files can be found in the "App_Executables" folder.
+You can delete all other extracted folders.
 
 On disc 2 (Play Disc) you'll have an audio folder (which contains the Radio Stations and more files).
 Copy all files from that Audio folder into the extracted audio folder within "App_Executables".
 
 # Windows
 
-The recommended way to extract the disc for windows is to install the game from Disc.
+The recommended way to extract the disc for windows is to install the game from disc.
 
 ## Steam Version
 
-The Steam Version of GTA3 is not supported yet.
+The Steam Version of GTA3 is similar to the disc version.
+You can find the unpacked game data in your Steam's directory (usually `C:\Program files(x86)\Steam` or `C:\Program files\Steam`) subfolder `\Steamapps\Common\grand theft auto 3`.
+That directory can be used directly for OpenRW.
