@@ -5,30 +5,25 @@ You usually have to install dependencies or set up your toolchain before you can
 ## Linux
 ### Ubuntu
 ```
-sudo apt install libbullet-dev libsdl2-dev libmad0-dev libglm-dev libsndfile-dev libopenal*
+sudo apt install libbullet-dev libsdl2-dev libmad0-dev libglm-dev libsndfile-dev
 ```
 
 ### Arch Linux
 ```
-pacman -S bullet glm libmad openal libsndfile sdl2
+pacman -S bullet glm libmad libsndfile sdl2
 ```
 Note that there is an [AUR package](https://aur.archlinux.org/packages/openrw-git/) which is maintained by a community member.
 
 ## macOS
 Mac users should install Xcode and those packages from Homebrew:
 ```
-brew install cmake bullet glm libsndfile mad openal-soft sdl2
-```
-
-OpenAL requires linking:
-```
-brew link --force openal-soft
+brew install cmake bullet glm libsndfile mad sdl2
 ```
 
 ## OpenBSD
 Only tested on -current
 ```
-pkg_add cmake libmad libsndfile openal glm bullet sdl2 gcc-4.9
+pkg_add cmake libmad libsndfile glm bullet sdl2 gcc-4.9
 ```
 
 On OpenBSD you will also need to tell openrw to build using `egcc` and `eg++`:
