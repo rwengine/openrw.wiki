@@ -7,6 +7,13 @@ These lists are in no particular order (yet).
 
 OpenRW is far from complete. Some of the tasks which must still be worked on are listed below.
 
+## Revise input
+For reference this is how GTA’s input system works in general: The game keeps two internal controllers (CPad) resembling PS2 pads that can be updated from physical game pads. They store the state of the last and the current frame. `!oldstate.button && newstate.button` is used to find pressed buttons. The analogs are in range -127 to 127.
+Everything is stored as a short (clarification necessary: Is “everything” a list of flags for each button? Are buttons analog?).
+
+Keyboard and mouse are mapped to these CPads depending on player mode (on foot, in vehicle, etc.). All subsystems that require input query the controller state on update. Functions are used to abstract the user’s mapping. Raw keyboard and mouse states are available as well (e.g. for PC-specific controls). The event handler updates a temporary state from the events, CPad::Update and related functions then copy the new state to the old state and the temporary state to the new state.
+Input in OpenRW used to be hardcoded to SDL2 functions. Some abstraction has been done by danhedron lately. However, the Script functions do not have access to the “CPad” data in OpenRW yet. Gamepads are also not supported in OpenRW yet.
+
 ## Create a list of all GTAs and their engine / data file formats
 
 (Contact @JayFoxRox for more information!)
