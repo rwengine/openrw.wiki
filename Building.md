@@ -31,18 +31,36 @@ On OpenBSD you will also need to tell openrw to build using `egcc` and `eg++`:
 export CC=egcc CXX=eg++ 
 ```
 
-# Build
+# Getting the source code
 
-Check out the repository, using git:
 ```
 git clone --recursive https://github.com/rwengine/openrw.git openrw
+```
+
+Note that you must use the recursive option to also clone the submodules.
+
+# Build
+
+## Most platforms
+
+```
 mkdir openrw-build
 cd openrw-build
 cmake -DCMAKE_BUILD_TYPE=Release ../openrw
 make
 ```
 
-## Build options
+## MinGW / MSYS
+
+```
+mkdir openrw-build
+cd openrw-build
+cmake -DCMAKE_BUILD_TYPE=Release ../openrw -G"MSYS Makefiles"
+make
+```
+
+## CMake Build options
+
 The default build configuration will only build rwgame. To build other components:
 * `BUILD_TESTS` — Build the test suite
 * `BUILD_VIEWER` — Build the Qt GUI for viewing data
