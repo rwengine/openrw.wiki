@@ -36,15 +36,20 @@ All following steps assume that you are running a MinGW Shell with the path set 
 
 ### Microsoft Visual Studio 2015
 
-*It is recommended that you use the MinGW / MSYS toolchain on Windows instead as it is easier to use.*
+*It is recommended that you use the MinGW / MSYS toolchain on Windows instead, because it is easier to use.*
 
 * Install CMake
-  * You can [download any Windows version here](https://cmake.org/download/)
+  * You can [download any Windows version here](https://cmake.org/download/).
+    If you use the graphical installer (.msi-File) you should choose one of the ["Add CMake to the system PATH"-options](http://i.imgur.com/mAAId4o.png) for convenience. If you don't do this (or use the version without installer), you'll manually have to add CMake to the `%PATH%` variable if you intend to use the console version. Alternatively, you can use the graphical user-interface for CMake.
+
 * Install Boost
-  * You can either build it from source or, the recommended way, install it from binary: [32 Bit version](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-32.exe/download) or [64 Bit Version](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download)
+  * You can either build it from source or, the recommended way, install it from binary: [32-Bit version](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-32.exe/download) or [64-Bit Version](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download)
+
 * Download our OpenRW dependencies package (includes binaries for Bullet, OpenAL, SDL2, GLM)
-  * Available as [32 Bit version] or [64 Bit version] *FIXME: Not available yet*
-* Install some git client such as [Git for Windows](https://git-scm.com/download/win)
+  * Available as [32-Bit version] or [64-Bit version] *FIXME: Not available yet*
+  * Extract the zip file after the download.
+
+* Install a Git client such as [Git for Windows](https://git-scm.com/download/win)
 
 ## macOS
 Mac users should install Xcode and those packages from Homebrew:
@@ -103,9 +108,21 @@ make
 
 ### Microsoft Visual Studio 2015
 
-#### Using the console (recommended)
+#### Using the command window or a shell (recommended)
 
-*FIXME*
+*FIXME: This does not work yet!*
+
+*This expects `cmake` in your `%PATH%` or shell environment*
+
+First, Set your shell path to the OpenRW folder using the `cd` command. Then run the following commands:
+
+```
+mkdir build
+cd build
+cmake .. -DRW_DEPENDENCIES="<path to the extracted dependencies you downloaded earlier>" -DBOOST_ROOT="<path to your boost installation>" -DBOOST_LIBRARYDIR="<path to your boost installation>/lib64-msvc-14.0"
+```
+
+*For 32-Bit replace the `lib64-msvc-` near the end by `lib32-msvc-`.*
 
 #### Using the GUI
 
