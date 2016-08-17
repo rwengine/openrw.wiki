@@ -141,7 +141,7 @@ Alternatively, you can build the solution from the terminal, using:
 cmake --build --target Release
 ```
 
-#### Using the GUI
+#### Using the CMake GUI
 
 You have to do these one-time steps which are necessary to generate a Visual Studio 2015 project file:
 
