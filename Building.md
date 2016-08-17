@@ -3,6 +3,9 @@
 You usually have to install dependencies or set up your toolchain before you can start building OpenRW.
 
 ## Linux
+
+It is assumed that you have a toolchain installed (including `gcc`, `cmake` and all standard libraries)
+
 ### Ubuntu
 ```
 sudo apt install libbullet-dev libsdl2-dev libmad0-dev libglm-dev libsndfile-dev
