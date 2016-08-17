@@ -4,7 +4,7 @@ You usually have to install dependencies or set up your toolchain before you can
 
 ## Linux
 
-It is assumed that you have a toolchain installed (including `gcc`, `cmake` and all standard libraries)
+*It is assumed that you have a toolchain installed (including `gcc`, `cmake` and all standard libraries)*
 
 ### Ubuntu
 ```
