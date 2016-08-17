@@ -127,7 +127,7 @@ First, Set your shell path to the OpenRW folder using the `cd` command. Then run
 ```
 mkdir build
 cd build
-cmake .. -DRW_DEPENDENCIES="<path to the extracted OpenRW dependencies>" -DBOOST_ROOT="<path to your boost installation>" -DBOOST_LIBRARYDIR="<path to your boost installation>/lib64-msvc-14.0"
+cmake .. -DRW_DEPENDENCIES="\<path to the extracted OpenRW dependencies\>" -DBOOST_ROOT="\<path to your boost installation\>" -DBOOST_LIBRARYDIR="\<path to your boost installation\>/lib64-msvc-14.0"
 ```
 
 *For 32-Bit replace the `lib64-msvc-` near the end by `lib32-msvc-`.*
@@ -148,11 +148,13 @@ You have to do these one-time steps which are necessary to generate a Visual Stu
 1. Start the CMake GUI.
 2. Click "Browse Source", select your OpenRW folder
 3. Click "Browse Build", create a new folder and select it
-4. Click on "Add Entry" and set Name: "RW_DEPENDENCIES", Type: "PATH", Value: "<path to the extracted OpenRW dependencies>"
-5. Click on "Add Entry" and set Name: "BOOST_ROOT", Type: "PATH", Value: "<path to your boost installation>"
-6. Click on "Add Entry" and set Name: "BOOST_LIBRARYDIR="<path to your boost installation>/lib64-msvc-14.0"
-7. Click on Configure
-8. Click on Generate
+4. Click on "Add Entry" and set Name: "RW_DEPENDENCIES", Type: "PATH", Value: "\<path to the extracted OpenRW dependencies\>"
+5. Click on "Add Entry" and set Name: "BOOST_ROOT", Type: "PATH", Value: "\<path to your boost installation\>"
+6. Click on "Add Entry" and set Name: "BOOST_LIBRARYDIR", Type: "PATH", Value: "\<path to your boost installation\>/lib64-msvc-14.0"
+7. Click on "Configure"
+  * For 32-Bit, set "Visual Studio 14 2015" as Generator
+  * For 64-Bit, set "Visual Studio 14 2015 Win64" as Generator
+8. Click on "Generate"
 
 This will generate an OpenRW.sln in the build folder you've chosen in Step 2.
 Open it using Visual Studio and compile OpenRW by building the solution.
