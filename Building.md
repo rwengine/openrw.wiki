@@ -31,9 +31,12 @@ pacman -S mingw-w64-x86_64-toolchain
 
 *FIXME: This is still missing a number of packages*
 
+You can close the MSYS shell now.
+All following steps assume that you are running a MinGW Shell with the path set to the OpenRW directory.
+
 ### Microsoft Visual Studio 2015
 
-*For Windows the build is a lot more complicated. It is recommended that you use the MinGW / MSYS toolchain on Windows instead.*
+*It is recommended that you use the MinGW / MSYS toolchain on Windows instead as it is easier to use.*
 
 * Install CMake
   * You can [download any Windows version here](https://cmake.org/download/)
@@ -62,13 +65,19 @@ export CC=egcc CXX=eg++
 
 # Getting the source code
 
+## Git
+
+Git is recommended if you also want to develop OpenRW.
+
 ```
 git clone --recursive https://github.com/rwengine/openrw.git openrw
 ```
 
-*Alternatively you can [download the latest source code package](https://github.com/rwengine/openrw/archive/master.zip)*
+*Note that you must use the `recursive` option to also clone the submodules.*
 
-*Note that you must use the recursive option to also clone the submodules.*
+## Source Package
+
+Alternatively, you can [download the latest source code package](https://github.com/rwengine/openrw/archive/master.zip).
 
 # Build
 
