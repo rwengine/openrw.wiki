@@ -87,7 +87,7 @@ make
 
 *FIXME*
 
-## CMake Build options
+# Additional CMake Build options
 
 The default build configuration will only build rwgame. To build other components:
 * `BUILD_TESTS` — Build the test suite
