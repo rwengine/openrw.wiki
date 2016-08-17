@@ -14,10 +14,12 @@ pacman -S bullet glm libmad libsndfile sdl2
 ```
 Note that there is an [AUR package](https://aur.archlinux.org/packages/openrw-git/) which is maintained by a community member.
 
-## MinGW / MSYS
+## Windows
+
+### MinGW / MSYS
 *FIXME*
 
-## Microsoft Visual Studio 2015
+### Microsoft Visual Studio 2015
 
 *For Windows the build is a lot more complicated. It is recommended that you use the MinGW / MSYS toolchain on Windows instead.*
 
@@ -64,7 +66,9 @@ cmake -DCMAKE_BUILD_TYPE=Release ../openrw
 make
 ```
 
-## MinGW / MSYS
+## Windows
+
+### MinGW / MSYS
 
 ```
 mkdir openrw-build
@@ -73,13 +77,13 @@ cmake -DCMAKE_BUILD_TYPE=Release ../openrw -G"MSYS Makefiles"
 make
 ```
 
-## Microsoft Visual Studio 2015
+### Microsoft Visual Studio 2015
 
-### Using the console (recommended)
+#### Using the console (recommended)
 
 *FIXME*
 
-### Using the GUI
+#### Using the GUI
 
 *FIXME*
 
