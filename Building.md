@@ -30,7 +30,7 @@ Note that there is an [AUR package](https://aur.archlinux.org/packages/openrw-gi
   * You can [download any Windows version here](https://cmake.org/download/)
 * Install Boost
   * You can either build it from source or, the recommended way, install it from binary: [32 Bit version](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-32.exe/download) or [64 Bit Version](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download)
-* Download our OpenRW dependencies
+* Download our OpenRW dependencies package (includes binaries for Bullet, OpenAL, SDL2, GLM)
   * Available as [32 Bit version] or [64 Bit version] *FIXME: Not available yet*
 
 ## macOS
