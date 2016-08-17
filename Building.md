@@ -14,6 +14,20 @@ pacman -S bullet glm libmad libsndfile sdl2
 ```
 Note that there is an [AUR package](https://aur.archlinux.org/packages/openrw-git/) which is maintained by a community member.
 
+## MinGW / MSYS
+*FIXME*
+
+## Microsoft Visual Studio 2015
+
+*For Windows the build is a lot more complicated. It is recommended that you use the MinGW / MSYS toolchain on Windows instead.*
+
+* Install CMake
+  * You can [download any Windows version here](https://cmake.org/download/)
+* Install Boost
+  * You can either build it from source or, the recommended way, install it from binary: [32 Bit version](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-32.exe/download) or [64 Bit Version](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download)
+* Download our OpenRW dependencies
+  * Available as [32 Bit version] or [64 Bit version] *FIXME: Not available yet*
+
 ## macOS
 Mac users should install Xcode and those packages from Homebrew:
 ```
@@ -58,6 +72,16 @@ cd openrw-build
 cmake -DCMAKE_BUILD_TYPE=Release ../openrw -G"MSYS Makefiles"
 make
 ```
+
+## Microsoft Visual Studio 2015
+
+### Using the console (recommended)
+
+*FIXME*
+
+### Using the GUI
+
+*FIXME*
 
 ## CMake Build options
 
