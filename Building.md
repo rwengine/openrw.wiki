@@ -4,7 +4,7 @@ You usually have to install dependencies or set up your toolchain before you can
 
 ## Linux
 
-*It is assumed that you have a toolchain installed (including `gcc`, `cmake` and all standard libraries)*
+*It is assumed that you have a toolchain installed (including `git`, `gcc`, `cmake` and all standard libraries)*
 
 ### Ubuntu
 ```
@@ -15,12 +15,21 @@ sudo apt install libbullet-dev libsdl2-dev libmad0-dev libglm-dev libsndfile-dev
 ```
 pacman -S bullet glm libmad libsndfile sdl2
 ```
-Note that there is an [AUR package](https://aur.archlinux.org/packages/openrw-git/) which is maintained by a community member.
+*Note that there is an [AUR package](https://aur.archlinux.org/packages/openrw-git/) which is maintained by a community member.*
 
 ## Windows
 
 ### MinGW / MSYS
-*FIXME*
+
+Start a MSYS shell and install the MinGW packages using the following command
+
+```
+pacman -S mingw-w64-x86_64-toolchain
+```
+
+*Note that this installs the 64-Bit toolchain. If you want to produce 32-Bit code you should instead install packages starting with `mingw-w64-i686-` instead of `mingw-w64-x86_64-`*
+
+*FIXME: This is still missing a number of packages*
 
 ### Microsoft Visual Studio 2015
 
@@ -32,6 +41,7 @@ Note that there is an [AUR package](https://aur.archlinux.org/packages/openrw-gi
   * You can either build it from source or, the recommended way, install it from binary: [32 Bit version](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-32.exe/download) or [64 Bit Version](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download)
 * Download our OpenRW dependencies package (includes binaries for Bullet, OpenAL, SDL2, GLM)
   * Available as [32 Bit version] or [64 Bit version] *FIXME: Not available yet*
+* Install some git client such as [Git for Windows](https://git-scm.com/download/win)
 
 ## macOS
 Mac users should install Xcode and those packages from Homebrew:
@@ -56,7 +66,9 @@ export CC=egcc CXX=eg++
 git clone --recursive https://github.com/rwengine/openrw.git openrw
 ```
 
-Note that you must use the recursive option to also clone the submodules.
+*Alternatively you can [download the latest source code package](https://github.com/rwengine/openrw/archive/master.zip)*
+
+*Note that you must use the recursive option to also clone the submodules.*
 
 # Build
 
