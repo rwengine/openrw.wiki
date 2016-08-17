@@ -127,7 +127,7 @@ First, Set your shell path to the OpenRW folder using the `cd` command. Then run
 ```
 mkdir build
 cd build
-cmake .. -DRW_DEPENDENCIES="\<path to the extracted OpenRW dependencies\>" -DBOOST_ROOT="\<path to your boost installation\>" -DBOOST_LIBRARYDIR="\<path to your boost installation\>/lib64-msvc-14.0"
+cmake .. -DRW_DEPENDENCIES="<path to the extracted OpenRW dependencies>" -DBOOST_ROOT="<path to your boost installation>" -DBOOST_LIBRARYDIR="<path to your boost installation>/lib64-msvc-14.0"
 ```
 
 *For 32-Bit replace the `lib64-msvc-` near the end by `lib32-msvc-`.*
