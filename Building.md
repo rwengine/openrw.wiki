@@ -138,7 +138,7 @@ Open it using Visual Studio and compile OpenRW by building the solution.
 Alternatively, you can build the solution from the terminal, using:
 
 ```
-cmake --build --target Release
+cmake --build . --target Release
 ```
 
 #### Using the CMake GUI
