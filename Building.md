@@ -4,7 +4,7 @@
   * There are also other ways which are not described here.
 * Try to avoid using path-names which contain spaces as your toolchain or OpenRW may not be able to handle it.
 * Use forward slashes (`/`) instead of backward slashes (`\`) for path-names unless explicitly stated otherwise.
-* Text in angle brackets (`<` and `>`) should be replaced by you (also remove the brackets!)
+* Text in angle brackets (`<` and `>`) should be replaced by you (also remove the brackets!).
 
 # Pre-steps
 
@@ -150,7 +150,9 @@ You have to do these one-time steps which are necessary to generate a Visual Stu
 3. Click "Browse Build", create a new folder and select it
 4. Click on "Add Entry" and set Name: "RW_DEPENDENCIES", Type: "PATH", Value: "\<path to the extracted OpenRW dependencies\>"
 5. Click on "Add Entry" and set Name: "BOOST_ROOT", Type: "PATH", Value: "\<path to your boost installation\>"
-6. Click on "Add Entry" and set Name: "BOOST_LIBRARYDIR", Type: "PATH", Value: "\<path to your boost installation\>/lib64-msvc-14.0"
+6. Click on "Add Entry" and set Name: "BOOST_LIBRARYDIR", Type: "PATH"
+  * For 32-Bit, set Value: "\<path to your boost installation\>/lib32-msvc-14.0"
+  * For 64-Bit, set Value: "\<path to your boost installation\>/lib64-msvc-14.0"
 7. Click on "Configure"
   * For 32-Bit, set "Visual Studio 14 2015" as Generator
   * For 64-Bit, set "Visual Studio 14 2015 Win64" as Generator
