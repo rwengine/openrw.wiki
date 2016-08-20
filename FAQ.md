@@ -21,7 +21,7 @@ Yes. For legal reasons we cannot distribute the original assets. Creating our ow
 
 ## How much of the game is currently functional or playable?
 You can check the [current progress on our playable mission tracker](https://github.com/rwengine/openrw/issues/52).
-Note that we still haven't finalized core gameplay elements yet. We are currently focussing on getting as much of the game playable as possible, we'll then polish the gameplay mechanics such as driving physics, camera behaviour etc.
+We are currently focussing on getting as much of the game playable as possible, we'll then polish the gameplay mechanics such as driving physics, camera behaviour etc. later.
 
 ## Will you add Multi-player/Mods?
 We're focusing on making it possible to play the original single player game right now.
