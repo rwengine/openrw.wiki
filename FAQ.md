@@ -20,7 +20,7 @@ Not yet. We're currently working on making GTA3 work, and after that VC and SA.
 Yes. For legal reasons we cannot distribute the original assets. Creating our own assets is a long-term goal.
 
 ## How much of the game is currently functional or playable?
-We are constantly developing OpenRW further. You can check the [current progress on our playable mission tracker](https://github.com/rwengine/openrw/issues/52).
+You can check the [current progress on our playable mission tracker](https://github.com/rwengine/openrw/issues/52).
 Note that we still haven't finalized core gameplay elements yet. We are currently focussing on getting as much of the game playable as possible, we'll then polish the gameplay mechanics such as driving physics, camera behaviour etc.
 
 ## Will you add Multi-player/Mods?
