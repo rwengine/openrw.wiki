@@ -16,3 +16,16 @@ These are macros defined in ``rw/defines.hpp`` that should be used to make the i
   * e.g. ``set(FOO_PATH "/tmp/foo")``
 * use ``lower_case`` for functions
   * e.g. ``add_executable(${EXECUTABLE_NAME} ${EXECUTABLE_SOURCES})``
+* use capitals for conditions
+  * e.g. ``if(SOME_VAR STREQUAL "FOO")``
+* leave closing statements empty
+
+### Example
+```
+set(SOME_VAR FALSE)
+if(NOT SOME_VAR)
+  message("SOME_VAR false")
+else()
+  message("SOME_VAR not false")
+endif()
+```
