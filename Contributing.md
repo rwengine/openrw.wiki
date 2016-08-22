@@ -11,6 +11,15 @@ Some of the complex behaviour is not known. If you would like to help others mak
 
 We also keep [a list of tasks](https://github.com/rwengine/openrw/wiki/Tasks) to avoid having too many opened issues at once.
 
+# Submitting pull requests
+If you are submitting a pull request for OpenRW:
+
+1. Include a reference to any issue the pull request is intended to address.
+2. Keep unrelated changes in separate pull requests so they can be accepted individually.
+3. If you aren't ready to merge your changes but are looking for feedback, include "[not ready]" in the title.
+4. Changes in behaviour should be shown to match the behaviour in the original game, if applicable.
+5. Ensure that the test suite still passes after your change, updating tests if required.
+
 # Guidelines
 These guidelines cover the types of changes that are likely to be accept and how to get those changes accepted.
 
