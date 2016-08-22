@@ -1,30 +1,12 @@
-The current code base has inconsistent style.
+This document outlines the coding convention that should be used when writing new code for OpenRW.
 
-New source code should follow this style, unless something is not mentioned in which case the [Google C++ style](https://google.github.io/styleguide/cppguide.html) should be used.
+# C++ Style
+The [Google C++ style](https://google.github.io/styleguide/cppguide.html) should be used for C++ code, with the following exceptions:
+* Exceptions may be used for _fatal_ situations that cannot be handled in any reasonable way
+ * e.g. the ScriptMachine throws when it encounters an instruction that isn't a valid opcode
 
-### Style
-* 1 tab per indent
-* space between keywords and other syntax. e.g.:
-  * ``if (expr)`` *not* ``if(expr)``
-* Braces always on a new line for:
-  * namespaces
-  * classes / structs
-  * functions
-* Braces can be placed on the same line for
-  * flow-control scopes. e.g.:
-    * ``if (expr) {`` or ``else {``
+## Asserts & Debugging
+These are macros defined in ``rw/defines.hpp`` that should be used to make the intended behaviour of code more clear:
 
-### Naming
-* Use ``struct`` for data structures with ideally just a ctor
-* Use ``class`` for complex objects
-* class members should be prefixed with ``m_``. e.g.:
-  * ``m_health``
-  * ``m_finalCountdown``
-* Use camelCase for member functions.
-* Constants and magic numbers should be prefixed with ``k``. e.g.:
-  * ``kDefaultHealth``
-  * ``kDefaultBindings``
-
-### Asserts & Debugging
-* use RW_UNIMPLEMENTED macro in ``rw/defines.hpp``
-* use RW_CHECK for non-fatal assertions
+* use RW_UNIMPLEMENTED for noting that a particular feature is not yet implemented.
+* use RW_CHECK for non-fatal assertions.
