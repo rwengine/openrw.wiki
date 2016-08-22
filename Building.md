@@ -43,8 +43,9 @@ pacman -S mingw-w64-x86_64-openal mingw-w64-x86_64-bullet mingw-w64-x86_64-glm m
 
 Next, type `cmake` to find out if you have an existing CMake installation. If you don't have it installed already (`command not found`), type `pacman -S cmake` to start the installation.
 
+*You can also install Git using `pacman -S git` if you don't have another Git installation and intend to use it.*
+
 You can close the MSYS shell now.
-All following steps assume that you are running a MinGW Shell with the path set to the OpenRW directory.
 
 ### Microsoft Visual Studio 2015
 
@@ -100,10 +101,12 @@ Alternatively, you can [download the latest source code package](https://github.
 
 ## Most platforms
 
+Open a shell in the OpenRW directory and type:
+
 ```
-mkdir openrw-build
-cd openrw-build
-cmake -DCMAKE_BUILD_TYPE=Release ../openrw
+mkdir build
+cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release
 make
 ```
 
@@ -111,10 +114,12 @@ make
 
 ### MinGW / MSYS
 
+Open a MinGW Shell (this is not the MSYS shell you've used to install MinGW!) in the OpenRW directory and type:
+
 ```
-mkdir openrw-build
-cd openrw-build
-cmake -DCMAKE_BUILD_TYPE=Release ../openrw -G"MSYS Makefiles"
+mkdir build
+cd build
+cmake .. -G"MSYS Makefiles" -DCMAKE_BUILD_TYPE=Release
 make
 ```
 
