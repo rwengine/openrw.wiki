@@ -12,5 +12,24 @@ Some of the complex behaviour is not known. If you would like to help others mak
 We also keep [a list of tasks](https://github.com/rwengine/openrw/wiki/Tasks) to avoid having too many opened issues at once.
 
 # Guidelines
+These guidelines cover the types of changes that are likely to be accept and how to get those changes accepted.
 
-The [CONTRIBUTING](https://github.com/rwengine/openrw/blob/master/CONTRIBUTING.md) document outlines how code contributions should be submitted.
+## What will be accepted
+* Changes that increase compatibility with the game data.
+* Changes that fix incorrect behaviour.
+* Fixes for technical issues, such as wide-screen or UHD resolution support.
+* Feature enhancements, such as improved support for different input schemes.
+
+### What will not be accepted
+* Changes where the ownership of the code is in question.
+* Changes to support non-GTA titles.
+
+## Evaluating pull requests
+
+Pull requests should be reviewed by as many people as possible for merging.
+Ideally at least two active contributors should review the changes before it is
+accepted, including the person who will accept the pull request.
+
+New code introduced by a change must follow the [coding conventions](https://github.com/rwengine/openrw/wiki/Coding-Conventions) to ensure new code is consistent.
+
+Changes that are likely to cause problems on different platforms, such as including a new system header or adding a dependency should be reviewed on at least Linux, macOS and Windows to ensure that OpenRW continues to work on supported platforms. 
