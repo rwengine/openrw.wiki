@@ -20,11 +20,11 @@ These guidelines cover the types of changes that are likely to be accept and how
 * Fixes for technical issues, such as wide-screen or UHD resolution support.
 * Feature enhancements, such as improved support for different input schemes.
 
-### What will not be accepted
+## What will not be accepted
 * Changes where the ownership of the code is in question.
 * Changes to support non-GTA titles.
 
-## Evaluating pull requests
+# Evaluating pull requests
 
 Pull requests should be reviewed by as many people as possible for merging.
 Ideally at least two active contributors should review the changes before it is
