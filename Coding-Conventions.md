@@ -8,5 +8,11 @@ The [Google C++ style](https://google.github.io/styleguide/cppguide.html) should
 ## Asserts & Debugging
 These are macros defined in ``rw/defines.hpp`` that should be used to make the intended behaviour of code more clear:
 
-* use RW_UNIMPLEMENTED for noting that a particular feature is not yet implemented.
-* use RW_CHECK for non-fatal assertions.
+* use RW_UNIMPLEMENTED for noting that a particular feature is not yet implemented
+* use RW_CHECK for non-fatal assertions
+
+# CMake Style
+* use ``CAPITAL_LETTERS`` for variables
+  * e.g. ``set(FOO_PATH "/tmp/foo")``
+* use ``lower_case`` for functions
+  * e.g. ``add_executable(${EXECUTABLE_NAME} ${EXECUTABLE_SOURCES})``
