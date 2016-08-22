@@ -1,6 +1,8 @@
 # How to Contribute
 If you would like to contribute to OpenRW, there are a few ways to help out.
 
+Please drop into the IRC channel #openrw on chat.freenode.net to discuss any questions about contributing.
+
 ## Write code. Fix Issues.
 There are many open issues for [bugs](https://github.com/rwengine/openrw/labels/bug), [enhancements](https://github.com/rwengine/openrw/labels/enhancement) and others. Tackling these tasks help get OpenRW closer to the goal of a 1.0 release.
 
