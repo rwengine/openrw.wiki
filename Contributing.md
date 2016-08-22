@@ -5,6 +5,9 @@ Please drop into the IRC channel #openrw on chat.freenode.net to discuss any que
 
 # Contributing without writing code
 
+## Reporting issues
+If you have discovered an issue that has not already been reported, please report it. See the [reporting issues](https://github.com/rwengine/openrw/wiki/Reporting-Issues) page on the information that should be included with the report.
+
 ## Document behaviour
 Some of the complex behaviour is not known. If you would like to help others make implementing OpenRW easier and more correct, please check out the issues tagged with [behaviour](https://github.com/rwengine/openrw/labels/behaviour). These issues document what behaviours need investigate to improve the implementation of OpenRW.
 
