@@ -26,5 +26,12 @@ We are currently focussing on getting as much of the game playable as possible, 
 ## Will you add Multi-player/Mods?
 We're focusing on making it possible to play the original single player game right now.
 
+## I'm getting the error "[OGL] Shader Compilation Failed". What's wrong?
+
+Your system probably doesn't have the required OpenGL 3.3 Core. In most cases this means you have to upgrade your GPU to be able to support OpenRW.
+
+If you are running a Mesa driver which supports OpenGL 3.0 Core but not OpenGL 3.3 Core, it might still be able to support all features required by OpenRW. Try overriding the returned OpenGL version using `MESA_GL_VERSION_OVERRIDE=3.3 MESA_GLSL_VERSION_OVERRIDE=330`.
+If your Mesa driver does not support that, you can use software rendering by setting the environment variable `LIBGL_ALWAYS_SOFTWARE=1`.
+
 ## Do you accept contributions?
 Yes! We need all help we can get to turn this project into reality. If you consider making any significant changes please do hop onto IRC (#openrw @ freenode) to discuss things.
