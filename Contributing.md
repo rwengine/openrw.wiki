@@ -39,6 +39,8 @@ Pull requests should be reviewed by as many people as possible for merging.
 Ideally at least two active contributors should review the changes before it is
 accepted, including the person who will accept the pull request.
 
+If you have reviewed a pull request and think it should be accepted, comment with "+1" and leave any notes about the change you may have.
+
 New code introduced by a change must follow the [coding conventions](https://github.com/rwengine/openrw/wiki/Coding-Conventions) to ensure new code is consistent.
 
-Changes that are likely to cause problems on different platforms, such as including a new system header or adding a dependency should be reviewed on at least Linux, macOS and Windows to ensure that OpenRW continues to work on supported platforms. 
+Changes that are likely to cause problems on different platforms, such as including a new system header or adding a dependency should be reviewed on at least Linux, macOS and Windows to ensure that OpenRW continues to work on supported platforms.
