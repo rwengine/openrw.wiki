@@ -3,11 +3,24 @@ If you would like to contribute to OpenRW, there are a few ways to help out.
 
 Please drop into the IRC channel #openrw on chat.freenode.net to discuss any questions about contributing.
 
-## Write code. Fix Issues.
-There are many open issues for [bugs](https://github.com/rwengine/openrw/labels/bug), [enhancements](https://github.com/rwengine/openrw/labels/enhancement) and others. Tackling these tasks help get OpenRW closer to the goal of a 1.0 release.
+# Contributing as a User
+
+> this belongs on some "user guide" page rather than here.
+
+## Get help & support
+If you need help running openrw please check the subreddit [r/openrw](https://reddit.com/r/openrw) or the IRC channel #openrw on chat.freenode.net. Do not post support issues on GitHub as they will be closed.
+
+## Reporting issues
+If you would like to report an issues with OpenRW, please check the [issues](https://github.com/rwengine/openrw/issues) page first to make sure it has not already been reported. You may be able to provide extra information on an already reported issues.
+
+# Contributing without writing code
 
 ## Document behaviour
 Some of the complex behaviour is not known. If you would like to help others make implementing OpenRW easier and more correct, please check out the issues tagged with [behaviour](https://github.com/rwengine/openrw/labels/behaviour). These issues document what behaviours need investigate to improve the implementation of OpenRW.
+
+# Contributing as a developer
+
+There are many open issues for [bugs](https://github.com/rwengine/openrw/labels/bug), [enhancements](https://github.com/rwengine/openrw/labels/enhancement) and others. Tackling these tasks help get OpenRW closer to the goal of a 1.0 release.
 
 ## Check the tasks
 
