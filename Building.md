@@ -29,15 +29,19 @@ pacman -S bullet glm libmad libsndfile sdl2
 
 ### MinGW / MSYS
 
-Start a MSYS shell and install the MinGW packages using the following command
+*If you don't have MSYS installed yet, download and install [MSYS](https://msys2.github.io/). Please do not include spaces in the MSYS2 install path.*
+
+Start a MSYS shell and install the MinGW packages for the toolchain and the dependencies using the following command:
 
 ```
-pacman -S mingw-w64-x86_64-toolchain
+pacman -Sy
+pacman -S mingw-w64-x86_64-gcc make
+pacman -S mingw-w64-x86_64-openal mingw-w64-x86_64-bullet mingw-w64-x86_64-glm mingw-w64-x86_64-libsndfile mingw-w64-x86_64-libmad mingw-w64-x86_64-SDL2 mingw-w64-x86_64-boost
 ```
 
 *Note that this installs the 64-Bit toolchain. If you want to produce 32-Bit code you should instead install packages starting with `mingw-w64-i686-` instead of `mingw-w64-x86_64-`*
 
-*FIXME: This is still missing a number of packages*
+Next, type `cmake` to find out if you have an existing CMake installation. If you don't have it installed already (`command not found`), type `pacman -S cmake` to start the installation.
 
 You can close the MSYS shell now.
 All following steps assume that you are running a MinGW Shell with the path set to the OpenRW directory.
