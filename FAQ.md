@@ -34,4 +34,4 @@ If you are running a Mesa driver which supports OpenGL 3.0 Core but not OpenGL 3
 If your Mesa driver does not support that, you can use software rendering by setting the environment variable `LIBGL_ALWAYS_SOFTWARE=1`.
 
 ## Do you accept contributions?
-Yes! We need all help we can get to turn this project into reality. If you consider making any significant changes please do hop onto IRC (#openrw @ freenode) to discuss things.
+Yes! We need all help we can get to turn this project into reality. Check the [contributing](https://github.com/rwengine/openrw/wiki/Contributing) page for more information.
