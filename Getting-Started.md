@@ -32,4 +32,4 @@ If you need help running openrw please check the subreddit [r/openrw](https://re
 If you would like to report an issue with OpenRW, please check the [issues](https://github.com/rwengine/openrw/issues) page first to make sure it has not already been reported. You may be able to provide extra information on an already reported issues.
 
 # Contributing
-If you would like to contribute features or fixes to OpenRW, please read the [Contributing](Contributing) and [Development](Development) pages for more information.
+If you would like to contribute features or fixes to OpenRW, please read the [contributing](Contributing) page for more information.
