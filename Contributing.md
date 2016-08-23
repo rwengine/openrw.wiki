@@ -15,6 +15,8 @@ Some of the complex behaviour is not known. If you would like to help others mak
 
 There are many open issues for [bugs](https://github.com/rwengine/openrw/labels/bug), [enhancements](https://github.com/rwengine/openrw/labels/enhancement) and others. Tackling these tasks help get OpenRW closer to the goal of a 1.0 release.
 
+We also have a [development](https://github.com/rwengine/openrw/wiki/Development) page to give tips about OpenRW debugging features to get you started.
+
 ## Check the tasks
 
 We also keep [a list of tasks](https://github.com/rwengine/openrw/wiki/Tasks) to avoid having too many opened issues at once.
