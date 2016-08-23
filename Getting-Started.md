@@ -28,8 +28,5 @@ be useful for looking inside archives and viewing textures.
 # Help & support
 If you need help running openrw please check the subreddit [r/openrw](https://reddit.com/r/openrw) or the IRC channel #openrw on chat.freenode.net. Do not post support issues on GitHub as they will be closed.
 
-# Reporting issues
-If you would like to report an issue with OpenRW, please check the [issues](https://github.com/rwengine/openrw/issues) page first to make sure it has not already been reported. You may be able to provide extra information on an already reported issues.
-
-# Contributing
+# Contributing & Reporting Issues
 If you would like to contribute features or fixes to OpenRW, please read the [contributing](Contributing) page for more information.
