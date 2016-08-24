@@ -23,14 +23,13 @@ You usually have to install dependencies or set up your toolchain before you can
 ```
 # pacman -S bullet glm libmad libsndfile sdl2
 ```
+*Note that there is an [AUR package](https://aur.archlinux.org/packages/openrw-git/) which is maintained by a community member.*
 
 ### Gentoo Linux
-`libsdl2` has to be compiled with OpenGL support so add `media-libs/libsdl2 opengl` to `/etc/portage/package.use`.
+SDL2 has to be compiled with OpenGL support so add `media-libs/libsdl2 opengl` to `/etc/portage/package.use`.
 ```
 # emerge -a sci-physics/bullet media-libs/glm media-libs/libmad media-libs/libsndfile media-libs/libsdl2
 ```
-
-*Note that there is an [AUR package](https://aur.archlinux.org/packages/openrw-git/) which is maintained by a community member.*
 
 ## Windows
 
