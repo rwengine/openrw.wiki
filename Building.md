@@ -16,13 +16,20 @@ You usually have to install dependencies or set up your toolchain before you can
 
 ### Ubuntu
 ```
-sudo apt install libbullet-dev libsdl2-dev libmad0-dev libglm-dev libsndfile-dev
+# apt install libbullet-dev libsdl2-dev libmad0-dev libglm-dev libsndfile-dev
 ```
 
 ### Arch Linux
 ```
-pacman -S bullet glm libmad libsndfile sdl2
+# pacman -S bullet glm libmad libsndfile sdl2
 ```
+
+### Gentoo Linux
+`libsdl2` has to be compiled with OpenGL support so add `media-libs/libsdl2 opengl` to `/etc/portage/package.use`.
+```
+# emerge -a bullet glm libmad libsndfile libsdl2
+```
+
 *Note that there is an [AUR package](https://aur.archlinux.org/packages/openrw-git/) which is maintained by a community member.*
 
 ## Windows
