@@ -49,7 +49,7 @@ Pull requests should be reviewed by as many people as possible for merging.
 Ideally at least two active contributors should review the changes before it is
 accepted, including the person who will accept the pull request.
 
-If you have reviewed a pull request and think it should be accepted, leave a comment stating that you have reviewed the changes and that they look good to you, and leave any notes about the change.
+If you have reviewed a pull request and think it should be accepted, leave a comment stating that you have reviewed the changes and that they look good to you, and leave any notes you may have.
 
 New code introduced by a change must follow the [coding conventions](https://github.com/rwengine/openrw/wiki/Coding-Conventions) to ensure new code is consistent.
 
