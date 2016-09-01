@@ -31,6 +31,11 @@ SDL2 has to be compiled with OpenGL support so add `media-libs/libsdl2 opengl` t
 # emerge -a sci-physics/bullet media-libs/glm media-libs/libmad media-libs/libsndfile media-libs/libsdl2
 ```
 
+### Fedora
+```
+# dnf install openal-soft-devel bullet-devel glm-devel libmad-devel libsndfile-devel SDL2-devel boost-devel
+```
+
 ## Windows
 
 ### MinGW / MSYS
