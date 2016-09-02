@@ -21,7 +21,7 @@ You usually have to install dependencies or set up your toolchain before you can
 
 ### Arch Linux
 ```
-# pacman -S bullet glm libmad libsndfile sdl2
+# pacman -S bullet glm libmad libsndfile sdl2 boost
 ```
 *Note that there is an [AUR package](https://aur.archlinux.org/packages/openrw-git/) which is maintained by a community member.*
 
