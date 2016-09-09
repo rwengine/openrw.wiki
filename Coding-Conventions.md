@@ -4,6 +4,7 @@ This document outlines the coding convention that should be used when writing ne
 The [Google C++ style](https://google.github.io/styleguide/cppguide.html) should be used for C++ code, with the following exceptions:
 * Exceptions may be used for _fatal_ situations that cannot be handled in any reasonable way
  * e.g. the ScriptMachine throws when it encounters an instruction that isn't a valid opcode
+* Indentation should be 4 spaces, as a good medium between horizontal space and clarity.
 
 ## Asserts & Debugging
 These are macros defined in ``rw/defines.hpp`` that should be used to make the intended behaviour of code more clear:
