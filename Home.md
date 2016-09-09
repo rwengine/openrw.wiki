@@ -1,7 +1,7 @@
 Welcome to the openrw wiki!
 
 # Community
-IRC: \#openrw @ freenode
+There is an openrw [subreddit](https://www.reddit.com/r/openrw), and an IRC chanel \#openrw on chat.freenode.net.
 
 # Media
 Some old screenshots and videos can be found on the [[Media]] page.
