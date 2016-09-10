@@ -16,7 +16,7 @@ You usually have to install dependencies or set up your toolchain before you can
 
 ### Ubuntu
 ```
-# apt install libbullet-dev libsdl2-dev libmad0-dev libglm-dev libsndfile-dev libboost-dev libboost-filesystem-dev libboost-system-dev
+# apt install libbullet-dev libsdl2-dev libmad0-dev libglm-dev libsndfile-dev libopenal-dev libboost-dev libboost-filesystem-dev libboost-system-dev libboost-program-options-dev
 ```
 
 ### Arch Linux
