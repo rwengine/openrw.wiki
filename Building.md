@@ -52,7 +52,7 @@ pacman -S mingw-w64-x86_64-openal mingw-w64-x86_64-bullet mingw-w64-x86_64-glm m
 
 *Note that this installs the 64-Bit toolchain. If you want to produce 32-Bit code you should instead install packages starting with `mingw-w64-i686-` instead of `mingw-w64-x86_64-`*
 
-Next, type `cmake` to find out if you have an existing CMake installation. If you don't have it installed already (`command not found`), type `pacman -S cmake` to start the installation.
+Next, type `cmake` to find out if you have an existing CMake installation. If you don't have it installed already (`command not found`), type `pacman -S mingw-w64-x86_64-cmake` for 64-bit version or `pacman -S mingw-w64-i686-cmake` for 32-bit version to start the installation.
 
 *You can also install Git using `pacman -S git` if you don't have another Git installation and intend to use it.*
 
