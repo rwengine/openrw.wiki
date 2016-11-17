@@ -78,7 +78,7 @@ You can close the MSYS shell now.
 ## macOS
 Mac users should install Xcode and those packages from Homebrew:
 ```
-brew install cmake bullet glm libsndfile mad sdl2
+brew install cmake bullet glm libsndfile mad sdl2 boost
 ```
 
 ## OpenBSD
