@@ -12,11 +12,14 @@ The contents of the file should look like:
 
 ```
 [game]
-path=/opt/games/Grand Theft Auto 3/        ; Game data path
-language=american                          ; Game language
+; Game data path
+path=/opt/games/Grand Theft Auto 3/
+; Game language
+language=american
 
 [input]
-invert_y=0                                 ; Invert camera Y
+; Invert mouse-look camera Y
+invert_y=0
 ```
 
 (Eventually the game will write this for you, but currently it must be done by hand)
