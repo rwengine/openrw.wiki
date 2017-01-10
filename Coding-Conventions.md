@@ -9,6 +9,7 @@ The [Google C++ style](https://google.github.io/styleguide/cppguide.html) should
 ## Asserts & Debugging
 These are macros defined in ``rw/defines.hpp`` that should be used to make the intended behaviour of code more clear:
 
+* use RW_MESSAGE for debug messages that won't apppear in release
 * use RW_UNIMPLEMENTED for noting that a particular feature is not yet implemented
 * use RW_CHECK for non-fatal assertions
 
