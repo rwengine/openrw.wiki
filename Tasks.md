@@ -127,7 +127,7 @@ Much of the code in OpenRW is not up to par, it is either poorly designed or bri
 ## Style fixes
 
 (Contact @danhedron for more information!)
-- [ ] We need a config for clang-format
+- [x] We need a config for clang-format
 - [ ] Code must be reviewed after re-formatting it to make sure it's behavior didn't break.
 
 ## Migration to FFMPEG or other audio libs
