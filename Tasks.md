@@ -22,6 +22,10 @@ This has been [partially done](https://docs.google.com/spreadsheets/d/1xecNKfEIy
 - [ ] Fill in all data
 - [ ] Add all releases to the list
 
+## AI Behaviour
+- [ ] Determine which opcodes invoke AI (e.g. 029D, 0194, 046B)
+- [ ] Implement interface to support AI opcodes
+
 ## Cheats
 
 Note: JayFoxRox already has some C style pseudo-code for this for a lot of GTA3 cheats.
@@ -120,6 +124,9 @@ Various missions don't work yet
 
 Much of the code in OpenRW is not up to par, it is either poorly designed or brittle. These are the issues that should be fixed over time to improve the code quality.
 
+## Remove allocations & pointers
+- [ ] Don't allocate memory for AI activity data & behaviour
+
 ## Style fixes
 
 (Contact @danhedron for more information!)
@@ -148,5 +155,5 @@ Billboards are currently stretched when viewed from the top
 
 ## TXD/DFF Loading
 
-- [ ] Properly store Texture Dictionary structure
+- [-] Properly store Texture Dictionary structure
 - [ ] Uncouple DFF and TXD loading from OpenGL
