@@ -26,6 +26,12 @@ This has been [partially done](https://docs.google.com/spreadsheets/d/1xecNKfEIy
 - [ ] Determine which opcodes invoke AI (e.g. 029D, 0194, 046B)
 - [ ] Implement interface to support AI opcodes
 
+## Pedestrians
+- [ ] Load pedestrian relationship data from ped.dat
+- [ ] Load zone pedestrian groups from pedgrp.dat
+- [ ] Load pedestrian disposition from pedstats.dat
+- [ ] Refactor animation group from CharacterObject
+
 ## Cheats
 
 Note: JayFoxRox already has some C style pseudo-code for this for a lot of GTA3 cheats.
