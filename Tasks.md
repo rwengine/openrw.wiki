@@ -27,10 +27,6 @@ This has been [partially done](https://docs.google.com/spreadsheets/d/1xecNKfEIy
 Note: JayFoxRox already has some C style pseudo-code for this for a lot of GTA3 cheats.
 SDL2 offers options to get a string of the last input text.
 
-## Use GXT Strings in OpenRW menu
-We currently use hardcoded strings. We should be using GXT strings so the menu is automaticly translated.
-http://public.sannybuilder.com/GXT/ for a list of GXT strings.
-
 ## Radio-Stations and Sound-Effects
 
 - [ ] Play radio
