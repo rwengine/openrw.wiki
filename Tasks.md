@@ -27,9 +27,7 @@ This has been [partially done](https://docs.google.com/spreadsheets/d/1xecNKfEIy
 - [ ] Implement interface to support AI opcodes
 
 ## Pedestrians
-- [ ] Load pedestrian relationship data from ped.dat
-- [ ] Load zone pedestrian groups from pedgrp.dat
-- [ ] Load pedestrian disposition from pedstats.dat
+- Load ped stats, groups and relationships (https://github.com/rwengine/openrw/pull/265)
 - [ ] Refactor animation group from CharacterObject
 
 ## Cheats
