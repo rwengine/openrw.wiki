@@ -38,7 +38,7 @@ SDL2 offers options to get a string of the last input text.
 ## Radio-Stations and Sound-Effects
 
 - [ ] Play radio
-  - [ ] Allow switching radio station
+- [ ] Allow switching radio station
 - [ ] Play vehicle motor sound effects
 - [ ] Play scripted sound effects
 - [ ] Play ped sound effects
@@ -59,7 +59,7 @@ SDL2 offers options to get a string of the last input text.
 ## Fire
 
 Required: Scripted fire, Projectile Fire
-Optional: Burning peds, Temporarily burning Vehicles, Vehicle damage visible burning, Flamethrower fire (VC only? Did III have one?)
+Optional: Burning peds, Temporarily burning Vehicles, Vehicle damage visible burning, Flamethrower fire
 - [ ] Document fire behaviour (scheduled tasks for burning characters / burn duration)
 
 ## Explosions
@@ -100,7 +100,7 @@ We are currently not able to save the game from OpenRW and there are remaining p
 
 ## Shooting / Weapons
 
-- [ ] Projectiles (Grenaded / Molotov)
+- [ ] Projectiles (Grenades / Molotov)
 - [ ] Flamethrower
 - [ ] Rocketlauncher
 - [ ] First Person Weapons / Mode
@@ -135,7 +135,7 @@ Much of the code in OpenRW is not up to par, it is either poorly designed or bri
 
 (Contact @danhedron for more information!)
 - [x] We need a config for clang-format
-- [ ] Code must be reviewed after re-formatting it to make sure it's behavior didn't break.
+- [ ] Code must be reviewed after re-formatting it to make sure its behavior didn't break.
 
 ## Migration to FFMPEG or other audio libs
 
