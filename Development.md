@@ -16,6 +16,7 @@ There are debug views accessible via the function keys that will present the gam
 * <kbd>F1</kbd> General statistics and state
 * <kbd>F2</kbd> Show AI paths, garage bounds, and vehicle spawner locations.
 * <kbd>F3</kbd> Render physics objects.
+* <kbd>F4</kbd> View object state.
 
 # Development Tools
 There are many tools within OpenRW geared to helping development of features or fixing issues.
