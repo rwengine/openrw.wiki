@@ -137,6 +137,11 @@ Much of the code in OpenRW is not up to par, it is either poorly designed or bri
 - [x] We need a config for clang-format
 - [ ] Code must be reviewed after re-formatting it to make sure its behavior didn't break.
 
+## Data Types
+OpenRW currently uses inappropriate datatypes for storing data:
+- Colour data is stored as a vec4 in places (e.g. ParticleDat::colour) where this level of precision is un-needed and simply complicates conversion from 32 BPP colour data.
+- Game Clock time is stored as seconds, which will suffer from precision issues as game play time increases.
+
 ## Migration to FFMPEG or other audio libs
 
 We are currently (August 2016) using libsndfile [for ADPCM] and libmad [for MP3]. We [heard bad things about libsndfile](https://github.com/lordmulder/libsndfile-MSVC/issues/1#issuecomment-237331393) and libmad is outdated (VC6 project file, last release in 2004).
