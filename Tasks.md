@@ -27,8 +27,7 @@ This has been [partially done](https://docs.google.com/spreadsheets/d/1xecNKfEIy
 - [ ] Implement interface to support AI opcodes
 
 ## Pedestrians
-- Load ped stats, groups and relationships (https://github.com/rwengine/openrw/pull/265)
-- [ ] Refactor animation group from CharacterObject
+- [ ] Improve wandering behaviour
 
 ## Cheats
 
@@ -116,6 +115,7 @@ We need a tool to collect information from main.scm. There is already a [propose
 - [ ] List of threads and what starts those threads (can only be automated partially!)
 - [ ] Which thread uses which opcode?
 - [ ] Tool must be cross-platform (maybe gta3sc based?)
+- [ ] Write test suite against GTA III for opcode behaviour
 
 ## Script opcodes implementation for nearly all missions
 
