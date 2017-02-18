@@ -161,8 +161,3 @@ Billboards are currently stretched when viewed from the top
 
 - [x] Fix all text-mode usages
 - [ ] _long term_: determine how to handle packaged & unpackaged files
-
-## TXD/DFF Loading
-
-- [-] Properly store Texture Dictionary structure
-- [ ] Uncouple DFF and TXD loading from OpenGL
