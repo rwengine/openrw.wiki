@@ -31,8 +31,7 @@ This has been [partially done](https://docs.google.com/spreadsheets/d/1xecNKfEIy
 
 ## Cheats
 
-Note: JayFoxRox already has some C style pseudo-code for this for a lot of GTA3 cheats.
-SDL2 offers options to get a string of the last input text.
+See #232 for more info and implement those stubs
 
 ## Radio-Stations and Sound-Effects
 
@@ -134,7 +133,6 @@ Much of the code in OpenRW is not up to par, it is either poorly designed or bri
 ## Style fixes
 
 (Contact @danhedron for more information!)
-- [x] We need a config for clang-format
 - [ ] Code must be reviewed after re-formatting it to make sure its behavior didn't break.
 
 ## Data Types
@@ -159,5 +157,4 @@ Billboards are currently stretched when viewed from the top
 
 ## ifstream Usage
 
-- [x] Fix all text-mode usages
 - [ ] _long term_: determine how to handle packaged & unpackaged files
