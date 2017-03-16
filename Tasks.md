@@ -82,9 +82,9 @@ We have to reverse engineer the color, texture name and orientation of the billb
 - [ ] Rhino turret
 - [ ] Yardie hydraulics
 - [ ] Taxi gives money
-- [ ] Police vehicle gives weapon
-- [ ] Ambulance gives health
-- [ ] Enforcer gives armor
+- [x] Police vehicle gives weapon
+- [x] Ambulance gives health
+- [x] Enforcer gives armor
 
 ## 2DFX system
 
