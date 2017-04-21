@@ -87,6 +87,10 @@ We have to reverse engineer the color, texture name and orientation of the billb
 - [x] Enforcer gives armor
 - [ ] Predator machine guns
 
+# Environment
+- [ ] Implement correct handling of in-water status and physics
+- [ ] Make water a hazard
+
 ## 2DFX system
 
 - [ ] Implement the 2D effects such as streetlight glow etc
@@ -130,6 +134,7 @@ Much of the code in OpenRW is not up to par, it is either poorly designed or bri
 
 ## Remove allocations & pointers
 - [ ] Don't allocate memory for AI activity data & behaviour
+- [ ] Transition to a hierarchical finite state machine to clean up code around animation handling
 
 ## Style fixes
 
