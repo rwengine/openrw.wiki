@@ -33,7 +33,7 @@ SDL2 has to be compiled with OpenGL support so add `media-libs/libsdl2 opengl` t
 
 ### Fedora
 ```
-# dnf install openal-soft-devel bullet-devel glm-devel libmad-devel libsndfile-devel SDL2-devel boost-devel
+# dnf install libGL-devel openal-soft-devel bullet-devel libmad-devel glm-devel libsndfile-devel SDL2-devel boost-devel
 ```
 
 ## Windows
