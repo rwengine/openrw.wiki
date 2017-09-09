@@ -8,7 +8,7 @@ We have heard from users successfully running OpenRW on various platforms includ
 
 ## What are the system requirements of OpenRW?
 
-A hard requirement would be C++11 and OpenGL 3.3 Core.
+A hard requirement would be C++14 and OpenGL 3.3 Core.
 Also, performance wise, OpenRW is currently not very optimized - Just try if it works for you.
 
 Chances are the system hardware requirements will get less, the software requirements will go up (as we upgrade to new development platforms, we are unable to support legacy software).
