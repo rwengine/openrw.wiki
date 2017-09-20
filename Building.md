@@ -16,12 +16,12 @@ You usually have to install dependencies or set up your toolchain before you can
 
 ### Ubuntu
 ```
-# apt install libbullet-dev libsdl2-dev libmad0-dev libglm-dev libsndfile-dev libopenal-dev libboost-dev libboost-filesystem-dev libboost-system-dev libboost-program-options-dev
+# apt install libbullet-dev libsdl2-dev libavcodec-dev libavformat-dev libglm-dev libopenal-dev libboost-dev libboost-filesystem-dev libboost-system-dev libboost-program-options-dev
 ```
 
 ### Arch Linux
 ```
-# pacman -S bullet glm libmad libsndfile sdl2 boost
+# pacman -S bullet glm ffmpeg sdl2 boost
 ```
 *Note that there is an [AUR package](https://aur.archlinux.org/packages/openrw-git/) which is maintained by a community member.*
 
