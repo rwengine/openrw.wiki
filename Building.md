@@ -42,15 +42,14 @@ SDL2 has to be compiled with OpenGL support so add `media-libs/libsdl2 opengl` t
 
 *If you don't have MSYS installed yet, download and install [MSYS](https://msys2.github.io/). Please do not include spaces in the MSYS install path.*
 
-Start a MSYS shell and install the MinGW packages for the toolchain and the dependencies using the following command:
+Start a MSYS2 MinGW shell and install the MinGW packages for the toolchain and the dependencies using the following command:
 
 ```
-pacman -Sy
-pacman -S mingw-w64-x86_64-gcc make
-pacman -S mingw-w64-x86_64-openal mingw-w64-x86_64-bullet mingw-w64-x86_64-glm mingw-w64-x86_64-libsndfile mingw-w64-x86_64-libmad mingw-w64-x86_64-SDL2 mingw-w64-x86_64-boost
+pacman -Syu
+pacman -S mingw-w64-x86_64-gcc make mingw-w64-x86_64-openal mingw-w64-x86_64-bullet mingw-w64-x86_64-glm mingw-w64-x86_64-ffmpeg mingw-w64-x86_64-SDL2 mingw-w64-x86_64-boost
 ```
 
-*Note that this installs the 64-Bit toolchain. If you want to produce 32-Bit code you should instead install packages starting with `mingw-w64-i686-` instead of `mingw-w64-x86_64-`*
+*Note that this installs the 64-bit toolchain. If you want to produce 32-bit code you should instead install packages starting with `mingw-w64-i686-` instead of `mingw-w64-x86_64-`*
 
 Next, type `cmake` to find out if you have an existing CMake installation. If you don't have it installed already (`command not found`), type `pacman -S mingw-w64-x86_64-cmake` for 64-bit version or `pacman -S mingw-w64-i686-cmake` for 32-bit version to start the installation.
 
