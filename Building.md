@@ -33,7 +33,7 @@ SDL2 has to be compiled with OpenGL support so add `media-libs/libsdl2 opengl` t
 
 ### Fedora
 ```
-# dnf install libGL-devel openal-soft-devel bullet-devel libmad-devel glm-devel libsndfile-devel SDL2-devel boost-devel
+# dnf install libGL-devel openal-soft-devel ffmpeg-devel bullet-devel glm-devel SDL2-devel boost-devel
 ```
 
 ## Windows
@@ -77,13 +77,13 @@ You can close the MSYS shell now.
 ## macOS
 Mac users should install Xcode and those packages from Homebrew:
 ```
-brew install cmake bullet glm libsndfile mad sdl2 boost
+brew install cmake bullet glm ffmpeg sdl2 boost
 ```
 
 ## OpenBSD
 Only tested on -current
 ```
-pkg_add cmake libmad libsndfile glm bullet sdl2 gcc-4.9
+pkg_add cmake ffmpeg glm bullet sdl2 gcc-4.9
 ```
 
 On OpenBSD you will also need to tell openrw to build using `egcc` and `eg++`:
