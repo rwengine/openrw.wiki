@@ -6,6 +6,11 @@ The [Google C++ style](https://google.github.io/styleguide/cppguide.html) should
  * e.g. the ScriptMachine throws when it encounters an instruction that isn't a valid opcode
 * Indentation should be 4 spaces, as a good medium between horizontal space and clarity.
 
+## Memory Management
+Dynamic allocations for large numbers of objects is discouraged. Large pools of objects should share allocations (however, this is not implemented yet).
+
+Dynamically allocated objects should be owned by a smart pointer, with a preference for ``std::unique_ptr``. If it's not possible to declare a single ownership, then ``std::shared_ptr`` should be used.
+
 ## Asserts & Debugging
 These are macros defined in ``rw/defines.hpp`` that should be used to make the intended behaviour of code more clear:
 
