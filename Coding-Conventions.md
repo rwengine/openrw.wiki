@@ -3,7 +3,7 @@ This document outlines the coding convention that should be used when writing ne
 # C++ Style
 The [Google C++ style](https://google.github.io/styleguide/cppguide.html) should be used for C++ code, with the following exceptions:
 * Exceptions may be used for _fatal_ situations that cannot be handled in any reasonable way
- * e.g. the ScriptMachine throws when it encounters an instruction that isn't a valid opcode
+  * e.g. the ScriptMachine throws when it encounters an instruction that isn't a valid opcode
 * Indentation should be 4 spaces, as a good medium between horizontal space and clarity.
 
 ## Memory Management
@@ -19,13 +19,14 @@ These are macros defined in ``rw/defines.hpp`` that should be used to make the i
 * use RW_CHECK for non-fatal assertions
 
 # CMake Style
+* Use targets and properties over variables where possible.
 * use ``CAPITAL_LETTERS`` for variables
   * e.g. ``set(FOO_PATH "/tmp/foo")``
 * use ``lower_case`` for functions
   * e.g. ``add_executable(${EXECUTABLE_NAME} ${EXECUTABLE_SOURCES})``
 * use capitals for conditions
   * e.g. ``if(SOME_VAR STREQUAL "FOO")``
-* leave closing statements empty
+* leave closing conditional statements empty
 
 ### Example
 ```
