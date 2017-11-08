@@ -4,7 +4,7 @@ This document outlines the coding convention that should be used when writing ne
 The [Google C++ style](https://google.github.io/styleguide/cppguide.html) should be used for C++ code, with the following exceptions:
 * Exceptions may be used for _fatal_ situations that cannot be handled in any reasonable way
   * e.g. the ScriptMachine throws when it encounters an instruction that isn't a valid opcode
-* Indentation should be 4 spaces, as a good medium between horizontal space and clarity.
+* Indentation should be 4 spaces, as a good medium between horizontal space and clarity. 
 
 ## Memory Management
 Dynamic allocations for large numbers of objects is discouraged. Large pools of objects should share allocations (however, this is not implemented yet).
