@@ -13,7 +13,7 @@ Some of the complex behaviour is not known. If you would like to help others mak
 
 # Contributing as a developer
 
-There are many open issues for [bugs](https://github.com/rwengine/openrw/labels/bug), [enhancements](https://github.com/rwengine/openrw/labels/enhancement) and others. Tackling these tasks help get OpenRW closer to the goal of a 1.0 release.
+There are many open issues for [bugs](https://github.com/rwengine/openrw/labels/bug), [enhancements](https://github.com/rwengine/openrw/labels/enhancement) and others. Tackling these tasks help get OpenRW closer to the goal of a 1.0 release. For new developers, issues tagged with [easy](https://github.com/rwengine/openrw/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy) are a good place to start.
 
 We also have a [development](https://github.com/rwengine/openrw/wiki/Development) page to give tips about OpenRW debugging features to get you started.
 
