@@ -17,9 +17,9 @@ There are many open issues for [bugs](https://github.com/rwengine/openrw/labels/
 
 We also have a [development](https://github.com/rwengine/openrw/wiki/Development) page to give tips about OpenRW debugging features to get you started.
 
-## Check the tasks
+## Check the tasks & issues.
 
-We also keep [a list of tasks](https://github.com/rwengine/openrw/wiki/Tasks) to avoid having too many opened issues at once.
+We also keep [a list of tasks](https://github.com/rwengine/openrw/wiki/Tasks) to avoid having too many opened issues at once. You can also find bugs or enhancements that might be "easy" tagged with the label [easy](https://github.com/rwengine/openrw/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy), these are a good place to start.
 
 # Submitting pull requests
 If you are submitting a pull request for OpenRW:
