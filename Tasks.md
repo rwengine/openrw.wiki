@@ -146,15 +146,6 @@ OpenRW currently uses inappropriate datatypes for storing data:
 - Colour data is stored as a vec4 in places (e.g. ParticleDat::colour) where this level of precision is un-needed and simply complicates conversion from 32 BPP colour data.
 - Game Clock time is stored as seconds, which will suffer from precision issues as game play time increases.
 
-## Migration to FFMPEG or other audio libs
-
-We are currently (August 2016) using libsndfile [for ADPCM] and libmad [for MP3]. We [heard bad things about libsndfile](https://github.com/lordmulder/libsndfile-MSVC/issues/1#issuecomment-237331393) and libmad is outdated (VC6 project file, last release in 2004).
-A change to FFMPEG would not only allow decoding of these formats, but it’s also proven to be highly portable.
-We will also be able to decode WMA audio (Radio stations on Xbox), BIK (Intro Movies on Xbox), MPEG (Intro Movies on PC), probably AC3Plus (Assumption about Radio station on PSP) and generally everything else we throw at it.
-We should however, discuss how we link this rather huge and complicated library.
-
-Note that we are using OpenAL and not the SDL audio subsystem. OpenAL provides 3D audio and EAX / EFX (which is also used by the original game) whereas we'd have to do manual mixing on SDL. We'd like to keep OpenAL (for now). Our current audio code can be found in https://github.com/rwengine/openrw/tree/master/rwengine/src/audio
-
 ## Camera aligned Billboard rendering
 
 Billboards are currently stretched when viewed from the top
