@@ -3,7 +3,7 @@ This document outlines the coding convention that should be used when writing ne
 ## Updating branch
 Sometimes when your pull is waiting for review, other ones can be merged. You can want to update your branch especially when merge conflict happens. You can fix that by rebasing.
 
-It doesn't create unneeded empty commit as merging.
+It doesn't create unnecessary empty commit as merging.
 
 Steps:
 
@@ -16,7 +16,6 @@ Steps:
 If there's conflict, you should also do:
 * Resolve conflict
 * `git add -A`
-* `git commit --amend`
 * `git rebase --continue`
 
 # C++ Style
