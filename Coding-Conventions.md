@@ -11,7 +11,7 @@ Steps:
 
 * `git rebase upstream/master` 
 
-If there's conflict, you should also do:
+If there's a conflict, you should also do:
 * Resolve conflict
 * `git add -A`
 * `git rebase --continue`
