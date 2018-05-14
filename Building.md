@@ -57,22 +57,22 @@ Next, type `cmake` to find out if you have an existing CMake installation. If yo
 
 You can close the MSYS shell now.
 
-### Microsoft Visual Studio 2015
+### Microsoft Visual Studio 2017
 
-*It is recommended that you use the MinGW / MSYS toolchain on Windows instead, because it is easier to use.*
+1. Install a Git client such as [Git for Windows](https://git-scm.com/download/win)
 
-* Install CMake
+2. Install CMake
   * You can [download any Windows version here](https://cmake.org/download/).
-    If you use the graphical installer (.msi-File) you should choose one of the ["Add CMake to the system PATH"-options](http://i.imgur.com/mAAId4o.png) for convenience. If you don't do this (or use the version without installer), you'll manually have to add CMake to the `%PATH%` variable if you intend to use the console version. Alternatively, you can use the graphical user-interface for CMake.
+  * If you use the graphical installer (.msi-File) you should choose one of the ["Add CMake to the system PATH"-options](http://i.imgur.com/mAAId4o.png) for convenience. If you don't do this (or use the version without installer), you'll manually have to add CMake to the `%PATH%` variable if you intend to use the console version. Alternatively, you can use the graphical user-interface for CMake.
 
-* Install Boost
-  * You can either build it from source or, the recommended way, install it from binary: [32-Bit version](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-32.exe/download) or [64-Bit Version](https://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/boost_1_61_0-msvc-14.0-64.exe/download)
+3. Install Boost
+  - Visual Studio 2017 needs version 14.1
+  - **This wiki assumes Boost is installed in `C:\boost`**
+  - You can either build it from source or, the recommended way, install it from binary
+  - Binaries: [32-bit](https://dl.bintray.com/boostorg/release/1.67.0/binaries/boost_1_67_0-msvc-14.1-32.exe) [64-bit](https://dl.bintray.com/boostorg/release/1.67.0/binaries/boost_1_67_0-msvc-14.1-64.exe)
+  - [Sources](https://dl.bintray.com/boostorg/release/1.67.0/source/boost_1_67_0.zip)
 
-* Download our OpenRW dependencies package (includes binaries for Bullet, OpenAL, SDL2, GLM)
-  * Available as [32-Bit version] or [64-Bit version] *FIXME: Not available yet*
-  * Extract the zip file after the download.
-
-* Install a Git client such as [Git for Windows](https://git-scm.com/download/win)
+2. Clone the openrw git project from `https://github.com/rwengine/openrw.git`
 
 ## macOS
 Mac users should install Xcode and those packages from Homebrew:
@@ -133,55 +133,48 @@ cmake .. -G"MSYS Makefiles" -DCMAKE_BUILD_TYPE=Release
 make
 ```
 
-### Microsoft Visual Studio 2015
-
-#### Using the command window or a shell (recommended)
-
-*FIXME: This does not work yet!*
+### Microsoft Visual Studio 2017
 
 *This expects `cmake` in your `%PATH%` or shell environment*
 
-First, Set your shell path to the OpenRW folder using the `cd` command. Then run the following commands:
+1. Open a command window
+   * This requires `cmake` to be your `%PATH%`
 
+2. Change the working directory to the checked out `openrw` directory
+
+3. Run the following (setting variables the following variables
+   - For 32-bit Release builds:
 ```
-mkdir build
-cd build
-cmake .. -DRW_DEPENDENCIES="<path to the extracted OpenRW dependencies>" -DBOOST_ROOT="<path to your boost installation>" -DBOOST_LIBRARYDIR="<path to your boost installation>/lib64-msvc-14.0"
+set PLATFORM=win32
+set CONFIGURATION=Release
+set CMAKE_GENERATOR=Visual Studio 15 2017
+set BOOST_ROOT=C:\boost
+set BOOST_VERSION=1.67.0
+set DEP_DIR=C:\dependencies
+set WIN_DEP_NAME=openrw-windows-dependencies
+set WIN_DEP_URL=https://github.com/rwengine/openrw-windows-dependencies
 ```
-
-*For 32-Bit replace the `lib64-msvc-` near the end by `lib32-msvc-`.*
-
-This will generate an OpenRW.sln in the build folder.
-Open it using Visual Studio and compile OpenRW by building the solution.
-
-Alternatively, you can build the solution from the terminal, using:
-
+   - For 64-bit Release builds: 
 ```
-cmake --build . --target Release
+set PLATFORM=x64
+set CONFIGURATION=Release
+set CMAKE_GENERATOR=Visual Studio 15 2017
+set BOOST_ROOT=C:\boost
+set BOOST_VERSION=1.67.0
+set DEP_DIR=C:\dependencies
+set WIN_DEP_NAME=openrw-windows-dependencies
+set WIN_DEP_URL=https://github.com/rwengine/openrw-windows-dependencies
 ```
-
-#### Using the CMake GUI
-
-You have to do these one-time steps which are necessary to generate a Visual Studio 2015 project file:
-
-1. Start the CMake GUI.
-2. Click "Browse Source", select your OpenRW folder
-3. Click "Browse Build", create a new folder and select it
-4. Click on "Add Entry" and set Name: "RW_DEPENDENCIES", Type: "PATH", Value: "\<path to the extracted OpenRW dependencies\>"
-5. Click on "Add Entry" and set Name: "BOOST_ROOT", Type: "PATH", Value: "\<path to your boost installation\>"
-6. Click on "Add Entry" and set Name: "BOOST_LIBRARYDIR", Type: "PATH"
-  * For 32-Bit, set Value: "\<path to your boost installation\>/lib32-msvc-14.0"
-  * For 64-Bit, set Value: "\<path to your boost installation\>/lib64-msvc-14.0"
-7. Click on "Configure"
-  * For 32-Bit, set "Visual Studio 14 2015" as Generator
-  * For 64-Bit, set "Visual Studio 14 2015 Win64" as Generator
-8. Click on "Generate"
-
-This will generate an OpenRW.sln in the build folder you've chosen in Step 2.
-Open it using Visual Studio and compile OpenRW by building the solution.
-
+4. Run the experimental script to fetch the dependencies, configure and build the project
+```
+ctest -S cmake/ctest/script_experimental.ctest
+```
+5. A Visual Studio 2017 project has been created in the `build\experimental` subdirectory.
+***
 # Additional CMake Build options
 
 The default build configuration will only build rwgame. To build other components:
 * `BUILD_TESTS` — Build the test suite
 * `BUILD_VIEWER` — Build the Qt GUI for viewing data
+
+An up-to-date list of (most) configuration options can be found at https://github.com/rwengine/openrw/blob/master/cmake_options.cmake
