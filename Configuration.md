@@ -20,6 +20,13 @@ language=american
 [input]
 ; Invert mouse-look camera Y
 invert_y=0
+
+[window]
+; Size of the window
+width=800
+height=600
+; Start in fullscreen
+fullscreen=0
 ```
 
 (Eventually the game will write this for you, but currently it must be done by hand)
