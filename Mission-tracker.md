@@ -1,7 +1,7 @@
 # Story Missions
 ## Portland
 ### 8-Ball
-* Give Me Liberty
+[ ] Give Me Liberty
 ### Luigi
 * Luigi's Girls
         ( Cutscene camera is wrong in one scene )
