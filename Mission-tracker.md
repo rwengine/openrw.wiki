@@ -5,7 +5,7 @@
 ### Luigi
 * Luigi's Girls
 
-        ( Cutscene camera is wrong in one scene )
+        Cutscene camera is wrong in one scene
 
 * Don't Spank Ma Bitch Up
 * Drive Misty For Me
