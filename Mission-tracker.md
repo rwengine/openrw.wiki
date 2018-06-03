@@ -8,7 +8,7 @@
 ## Luigi
 
 - [x] Don't Spank My Bitch Up
-- [ ] Drive Misty For Me
+- [x] Drive Misty For Me
 
 ## Joey
 
@@ -154,7 +154,7 @@
 - [ ] Portland Import/Export Garage
 - [ ] Portland Emergency Vehicle Crane
 - [ ] Shoreside Vale Import/Export Garage
-- [ ] 100 Hidden Packages
+- [x] 100 Hidden Packages
 - [ ] 20 Rampages
 - [ ] 20 Unique Jumps
 
