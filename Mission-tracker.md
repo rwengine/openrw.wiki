@@ -7,7 +7,7 @@
 
 ## Luigi
 
-- [ ] Don't Spank My Bitch Up
+- [x] Don't Spank My Bitch Up
 - [ ] Drive Misty For Me
 
 ## Joey
