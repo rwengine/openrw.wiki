@@ -1,124 +1,164 @@
-# Story Missions
-## Portland
-### 8-Ball
-* Give Me Liberty
-### Luigi
-* Luigi's Girls
+# Story
 
-        Cutscene camera is wrong in one scene
+## Introduction
 
-* Don't Spank Ma Bitch Up
-* Drive Misty For Me
-* Pump-Action Pimp (optional)
-* The Fuzz Ball (optional)
+- [x] Intro Movie
+- [x] Give Me Liberty and Luigi's Girls
 
-        Broken world (Culling bad?)
-        Thinks the car is full (Opcodes 01EA and 01E9)
-        Missing timer
+## Luigi
 
-### Joey
-* Mike Lips Last Lunch
+- [ ] Don't Spank My Bitch Up
+- [ ] Drive Misty For Me
 
-        Bombshop doesn't work
+## Joey
 
-* Farewell 'Chunky' Lee Chong
+- [ ] Mike Lips Last Lunch [```#107```](/rwengine/openrw/issues/107)
+- [ ] Farewell 'Chunky' Lee Chong
+- [ ] Van Heist
+- [ ] Cipriani's Chauffeur
 
-        Missing fight AI
+## Toni
 
-* Van Heist
+- [ ] Taking Out The Laundry
+- [ ] The Pick-Up
+- [ ] Salvatore's Called A Meeting
+- [ ] Triads And Tribulations
+- [ ] Blow Fish
 
-        Camera in cutscene broken
-        Missing vehicle AI
-        Even if van is stolen no instructions are given
-        Van almost undrivable due to physics
+## Salvatore
 
-* Cipriani's Chauffeur
+- [ ] Chaperone
+- [ ] Cutting The Grass
+- [ ] Bomb Da Base: Act I
+- [ ] Bomb Da Base: Act II
+- [ ] Last Requests
 
-        Crashes before cutscene because vehicle in opcode_01f4 is nullptr (why?)
+## Asuka
 
-* Dead Skunk in the Trunk (optional)
+- [ ] Sayonara Salvatore
+- [ ] Under Surveillance
+- [ ] Paparazzi Purge
+- [ ] Payday For Ray
 
-        Missing vehicle AI (Forelli Brothers don't work)
-        Crusher doesn't work
+## Ray
 
-* The Getaway (optional)
+- [ ] Silence The Sneak
+- [ ] Arms Shortage
+- [ ] Evidence Dash
 
-        Nothing happens at pickup location
+## Donald
 
-### Toni
-* Taking Out The Laundry
+- [ ] Liberator
+- [ ] Waka-Gashira Wipeout!
+- [ ] A Drop In The Ocean
+- [ ] Grand Theft Aero
 
-        Vans can not be destroyed
+## Asuka
 
-* The Pick-Up
+- [ ] Bait
+- [ ] Espresso-2-Go!
+- [ ] S.A.M.
 
-        Can't pickup the briefcase
+## Catalina
 
-* Salvatore's Called A Meeting
+- [ ] The Exchange
 
-        Cutscene / entering the limo at Joes does never ends
+# Optional
 
-### Salvatore
+## Luigi
 
-* Chaperone
+- [ ] Pump-Action Pimp
+- [ ] The Fuzz Ball
 
-        Camera in cutscene is bad
-        Cutscene never ends
+## Joey
 
-### Toni
+- [ ] Dead Skunk In The Trunk
+- [ ] The Getaway
 
-* Triads and Tribulations
+## Asuka
 
-        Crash in opcode_00a1 after cutscene (character is nullptr maybe?)
+- [ ] Two-Faced Tanner
 
-* Blow Fish
+## Kenji
 
-### Salvatore
-* Cutting The Grass
-* Bomb Da Base: Act I
+- [ ] Kanbu Bust-Out
+- [ ] Grand Theft Auto
+- [ ] Deal Steal
+- [ ] Shima
+- [ ] Smack Down
 
-### 8-Ball
-* Bomb Da Base: Act II
+## Ray
 
-### Salvatore
-* Last Requests
+- [ ] Gone Fishing
+- [ ] Plaster Blaster
+- [ ] Marked Man
 
-## Staunton Island
-### Asuka
-* Sayonara Salvatore
-* Under Surveillance
-* Paparazzi Purge
-* Payday For Ray
-* Two-Faced Tanner
+## Donald
 
-### Kenji
-* Kanbu Bust-out
-* Grand Theft Auto
-* Deal Steal
-* Shima
-* Smack Down
-### Ray
-* Silence The Sneak
-* Arms Shortage
-* Evidence Dash
-* Gone Fishing
-* Plaster Blaster
-### Donald
-* Liberator
-* Waka-Gashira Wipeout
-* A Drop In The Ocean
-* Grand Theft Aero
-* Escort Service
-* Decoy
-* Love's Disappearance
-### Ray
-* Marked Man
-### Asuka
-* Bait  
-* Espresso-2-Go!  
-* S.A.M.  
-### Catalina
-* Ransom
-## Shoreside Vale
-### Catalina
-* The Exchange
+- [ ] Escort Service
+- [ ] Decoy
+- [ ] Love's Disappearance
+
+## Marty Chonks
+
+- [ ] The Crook
+- [ ] The Thieves
+- [ ] The Wife
+- [ ] Her Lover
+
+## El Burro
+
+- [ ] Turismo
+- [ ] I Scream, You Scream
+- [ ] Trial By Fire
+- [ ] Big'N'Veiny
+
+## King Courtney
+
+- [ ] Bling-Bling Scramble
+- [ ] Uzi Rider
+- [ ] Gangcar Round-Up
+- [ ] Kingdom Come
+
+## D-Ice
+
+- [ ] Uzi Money
+- [ ] Toyminator
+- [ ] Rigged To Blow
+- [ ] Bullion Run
+- [ ] Rumble
+
+## Off-Road
+
+- [ ] Patriot Playground
+- [ ] A Ride In The Park
+- [ ] Gripped!
+- [ ] Multistorey Mayhem
+
+## RC missions
+
+- [ ] RC Diablo Destruction
+- [ ] RC Mafia Massacre
+- [ ] RC Rumpo Rampage
+- [ ] RC Casino Calamity
+
+## Submissions
+
+- [ ] Paramedic
+- [ ] Firefighter
+- [ ] Vigilante
+- [ ] Taxi Driver
+
+## Non-missions
+
+- [ ] Portland Import/Export Garage
+- [ ] Portland Emergency Vehicle Crane
+- [ ] Shoreside Vale Import/Export Garage
+- [ ] 100 Hidden Packages
+- [ ] 20 Rampages
+- [ ] 20 Unique Jumps
+
+## Misc
+
+- [ ] Hospital Info Scene
+- [ ] Police Station Info Scene
