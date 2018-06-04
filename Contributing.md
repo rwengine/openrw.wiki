@@ -27,8 +27,13 @@ If you are submitting a pull request for OpenRW:
 1. Include a reference to any issue the pull request is intended to address.
 2. Keep unrelated changes in separate pull requests so they can be accepted individually.
 3. If you aren't ready to merge your changes but are looking for feedback, include "[not ready]" in the title.
-4. Changes in behaviour should be shown to match the behaviour in the original game, if applicable.
-5. Ensure that the test suite still passes after your change, updating tests if required.
+4. You should provide a reasonable justification for the change. For example:
+    - This implements required opcodes.
+    - This improves the quality of the code.
+    - This fixes a bug in OpenRW.
+5. Provide details of how you are testing your PR. For example:
+    - The test suite is passing.
+    - I checked it manually in a new game and from a save.
 
 # Guidelines
 These guidelines cover the types of changes that are likely to be accept and how to get those changes accepted.
