@@ -131,7 +131,7 @@
 ## Off-Road
 
 - [ ] Patriot Playground
-- [ ] A Ride In The Park
+- [ ] A Ride In The Park [```#506```](/rwengine/openrw/issues/506)
 - [ ] Gripped!
 - [ ] Multistorey Mayhem
 
@@ -144,21 +144,21 @@
 
 ## Submissions
 
-- [ ] Paramedic
+- [ ] Paramedic [```#491```](/rwengine/openrw/issues/491)
 - [ ] Firefighter
-- [ ] Vigilante
-- [ ] Taxi Driver
+- [ ] Vigilante [```#491```](/rwengine/openrw/issues/491)
+- [x] Taxi Driver
 
 ## Non-missions
 
-- [ ] Portland Import/Export Garage
-- [ ] Portland Emergency Vehicle Crane
-- [ ] Shoreside Vale Import/Export Garage
+- [ ] Portland Import/Export Garage [```#107```](/rwengine/openrw/issues/107)
+- [ ] Portland Emergency Vehicle Crane [```#107```](/rwengine/openrw/issues/107)
+- [ ] Shoreside Vale Import/Export Garage [```#107```](/rwengine/openrw/issues/107)
 - [x] 100 Hidden Packages
-- [ ] 20 Rampages
+- [ ] 20 Rampages [```#504```](/rwengine/openrw/issues/504)
 - [ ] 20 Unique Jumps
 
 ## Misc
 
-- [ ] Hospital Info Scene
-- [ ] Police Station Info Scene
+- [x] Hospital Info Scene
+- [x] Police Station Info Scene
