@@ -122,9 +122,9 @@
 
 ## D-Ice
 
-- [ ] Uzi Money
+- [ ] Uzi Money [```#504```](/rwengine/openrw/issues/504)
 - [ ] Toyminator
-- [ ] Rigged To Blow
+- [ ] Rigged To Blow [```#107```](/rwengine/openrw/issues/107)
 - [ ] Bullion Run
 - [ ] Rumble
 
