@@ -31,7 +31,7 @@
 - [x] Cutting The Grass
 - [x] Bomb Da Base: Act I
 - [ ] Bomb Da Base: Act II [```#499```](/rwengine/openrw/issues/499)
-- [ ] Last Requests  [```#416```](/rwengine/openrw/issues/416)
+- [ ] Last Requests [```#416```](/rwengine/openrw/issues/416)
 
 ## Asuka
 
@@ -89,29 +89,29 @@
 
 ## Ray
 
-- [ ] Gone Fishing
+- [ ] Gone Fishing [```#416```](/rwengine/openrw/issues/416)
 - [ ] Plaster Blaster
 - [ ] Marked Man
 
 ## Donald
 
 - [ ] Escort Service
-- [ ] Decoy
-- [ ] Love's Disappearance
+- [ ] Decoy [```#500```](/rwengine/openrw/issues/500)
+- [x] Love's Disappearance
 
 ## Marty Chonks
 
-- [ ] The Crook
-- [ ] The Thieves
-- [ ] The Wife
-- [ ] Her Lover
+- [ ] The Crook [```#107```](/rwengine/openrw/issues/107)
+- [x] The Thieves [```#107```](/rwengine/openrw/issues/107)
+- [x] The Wife
+- [x] Her Lover
 
 ## El Burro
 
-- [ ] Turismo
-- [ ] I Scream, You Scream
-- [ ] Trial By Fire
-- [ ] Big'N'Veiny
+- [x] Turismo
+- [x] I Scream, You Scream
+- [ ] Trial By Fire [```#504```](/rwengine/openrw/issues/504)
+- [ ] Big'N'Veiny [```#493```](/rwengine/openrw/issues/493) [```#500```](/rwengine/openrw/issues/500)
 
 ## King Courtney
 
@@ -130,7 +130,7 @@
 
 ## Off-Road
 
-- [ ] Patriot Playground
+- [ ] Patriot Playground [```#506```](/rwengine/openrw/issues/506)
 - [ ] A Ride In The Park [```#506```](/rwengine/openrw/issues/506)
 - [ ] Gripped!
 - [ ] Multistorey Mayhem
