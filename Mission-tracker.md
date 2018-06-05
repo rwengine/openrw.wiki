@@ -81,11 +81,11 @@
 
 ## Kenji
 
-- [ ] Kanbu Bust-Out
-- [ ] Grand Theft Auto
+- [ ] Kanbu Bust-Out [```#107```](/rwengine/openrw/issues/107)
+- [x] Grand Theft Auto [```#107```](/rwengine/openrw/issues/107)
 - [ ] Deal Steal
-- [ ] Shima
-- [ ] Smack Down
+- [x] Shima
+- [x] Smack Down
 
 ## Ray
 
