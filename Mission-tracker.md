@@ -31,11 +31,11 @@
 - [x] Cutting The Grass
 - [x] Bomb Da Base: Act I
 - [ ] Bomb Da Base: Act II [```#499```](/rwengine/openrw/issues/499)
-- [ ] Last Requests
+- [ ] Last Requests  [```#416```](/rwengine/openrw/issues/416)
 
 ## Asuka
 
-- [ ] Sayonara Salvatore
+- [x] Sayonara Salvatore
 - [ ] Under Surveillance
 - [ ] Paparazzi Purge
 - [ ] Payday For Ray
