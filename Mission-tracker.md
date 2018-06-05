@@ -13,24 +13,24 @@
 ## Joey
 
 - [ ] Mike Lips Last Lunch [```#107```](/rwengine/openrw/issues/107)
-- [ ] Farewell 'Chunky' Lee Chong
-- [ ] Van Heist
+- [x] Farewell 'Chunky' Lee Chong
+- [ ] Van Heist [```#107```](/rwengine/openrw/issues/107) [```#416```](/rwengine/openrw/issues/416)
 - [ ] Cipriani's Chauffeur
 
 ## Toni
 
-- [ ] Taking Out The Laundry
-- [ ] The Pick-Up
+- [ ] Taking Out The Laundry [```#492```](/rwengine/openrw/issues/492)
+- [ ] The Pick-Up [```#492```](/rwengine/openrw/issues/492)
 - [ ] Salvatore's Called A Meeting
-- [ ] Triads And Tribulations
+- [x] Triads And Tribulations
 - [ ] Blow Fish
 
 ## Salvatore
 
-- [ ] Chaperone
-- [ ] Cutting The Grass
-- [ ] Bomb Da Base: Act I
-- [ ] Bomb Da Base: Act II
+- [ ] Chaperone [```#107```](/rwengine/openrw/issues/107)
+- [x] Cutting The Grass
+- [x] Bomb Da Base: Act I
+- [ ] Bomb Da Base: Act II [```#499```](/rwengine/openrw/issues/499)
 - [ ] Last Requests
 
 ## Asuka
