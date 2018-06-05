@@ -50,8 +50,8 @@
 
 - [ ] Liberator
 - [ ] Waka-Gashira Wipeout!
-- [ ] A Drop In The Ocean
-- [ ] Grand Theft Aero
+- [ ] A Drop In The Ocean [```#416```](/rwengine/openrw/issues/416)
+- [x] Grand Theft Aero
 
 ## Asuka
 
@@ -67,17 +67,17 @@
 
 ## Luigi
 
-- [ ] Pump-Action Pimp
-- [ ] The Fuzz Ball
+- [ ] Pump-Action Pimp [```#492```](/rwengine/openrw/issues/492)
+- [ ] The Fuzz Ball [```#491```](/rwengine/openrw/issues/491) [```#500```](/rwengine/openrw/issues/500)
 
 ## Joey
 
-- [ ] Dead Skunk In The Trunk
-- [ ] The Getaway
+- [ ] Dead Skunk In The Trunk [```#107```](/rwengine/openrw/issues/107)
+- [ ] The Getaway [```#491```](/rwengine/openrw/issues/491)
 
 ## Asuka
 
-- [ ] Two-Faced Tanner
+- [x] Two-Faced Tanner
 
 ## Kenji
 
