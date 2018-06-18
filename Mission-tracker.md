@@ -30,7 +30,7 @@
 - [ ] Chaperone [```#107```](/rwengine/openrw/issues/107)
 - [x] Cutting The Grass
 - [x] Bomb Da Base: Act I
-- [ ] Bomb Da Base: Act II [```#499```](/rwengine/openrw/issues/499)
+- [ ] Bomb Da Base: Act II
 - [ ] Last Requests [```#416```](/rwengine/openrw/issues/416)
 
 ## Asuka
@@ -68,12 +68,12 @@
 ## Luigi
 
 - [ ] Pump-Action Pimp [```#492```](/rwengine/openrw/issues/492)
-- [ ] The Fuzz Ball [```#491```](/rwengine/openrw/issues/491)
+- [ ] The Fuzz Ball
 
 ## Joey
 
 - [ ] Dead Skunk In The Trunk [```#107```](/rwengine/openrw/issues/107)
-- [ ] The Getaway [```#491```](/rwengine/openrw/issues/491)
+- [ ] The Getaway
 
 ## Asuka
 
