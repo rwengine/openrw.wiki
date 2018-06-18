@@ -144,9 +144,9 @@
 
 ## Submissions
 
-- [ ] Paramedic [```#491```](/rwengine/openrw/issues/491)
+- [x] Paramedic
 - [ ] Firefighter
-- [ ] Vigilante [```#491```](/rwengine/openrw/issues/491)
+- [x] Vigilante
 - [x] Taxi Driver
 
 ## Non-missions
