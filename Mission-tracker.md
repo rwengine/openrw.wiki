@@ -1,4 +1,4 @@
-**Feel free to test missions and corrent this tracker if you find any errors.**
+**Feel free to test missions and correct this tracker if you find any errors.**
 
 # Story
 
