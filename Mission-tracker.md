@@ -68,7 +68,7 @@
 ## Luigi
 
 - [ ] Pump-Action Pimp [```#492```](/rwengine/openrw/issues/492)
-- [ ] The Fuzz Ball [```#491```](/rwengine/openrw/issues/491) [```#500```](/rwengine/openrw/issues/500)
+- [ ] The Fuzz Ball [```#491```](/rwengine/openrw/issues/491)
 
 ## Joey
 
@@ -96,7 +96,7 @@
 ## Donald
 
 - [ ] Escort Service
-- [ ] Decoy [```#500```](/rwengine/openrw/issues/500)
+- [ ] Decoy
 - [x] Love's Disappearance
 
 ## Marty Chonks
