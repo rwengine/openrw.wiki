@@ -1,3 +1,5 @@
+Feel free to test missions and corrent this tracker if you find any errors.
+
 # Story
 
 ## Introduction
