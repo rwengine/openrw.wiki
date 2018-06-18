@@ -38,7 +38,7 @@
 - [x] Sayonara Salvatore
 - [ ] Under Surveillance [```#492```](/rwengine/openrw/issues/492)
 - [ ] Paparazzi Purge [```#416```](/rwengine/openrw/issues/416) [```#492```](/rwengine/openrw/issues/492)
-- [ ] Payday For Ray [```#498```](/rwengine/openrw/issues/498)
+- [x] Payday For Ray
 
 ## Ray
 
