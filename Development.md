@@ -18,6 +18,10 @@ There are debug views accessible via the function keys that will present the gam
 * <kbd>F3</kbd> Render physics objects.
 * <kbd>F4</kbd> View object state.
 
+## Loading Saves
+OpenRW can load original game saves. Simply loading a saved created with GTA III with the situation you need to test is a helpful way to speed up debugging or development. The ``-l/--load`` switch can be used to provide a file path to a ``.b`` save file to load.
+
+
 # Development Tools
 There are many tools within OpenRW geared to helping development of features or fixing issues.
 
