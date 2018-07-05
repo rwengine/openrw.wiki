@@ -176,5 +176,6 @@ ctest -S cmake/ctest/script_experimental.ctest
 The default build configuration will only build rwgame. To build other components:
 * `BUILD_TESTS` — Build the test suite
 * `BUILD_VIEWER` — Build the Qt GUI for viewing data
+* `ENABLE_SANITIZERS` — Enable selected sanitizers for easier debugging (available: address, undefined, leak, thread)
 
 An up-to-date list of (most) configuration options can be found at https://github.com/rwengine/openrw/blob/master/cmake_options.cmake
