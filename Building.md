@@ -33,7 +33,7 @@ SDL2 has to be compiled with OpenGL support so add `media-libs/libsdl2 opengl` t
 
 ### Fedora
 ```
-# dnf install libGL-devel openal-soft-devel ffmpeg-devel bullet-devel glm-devel SDL2-devel boost-devel
+# dnf install cmake libGL-devel openal-soft-devel ffmpeg-devel bullet-devel glm-devel SDL2-devel boost-devel
 ```
 
 ## Windows
@@ -59,20 +59,16 @@ You can close the MSYS shell now.
 
 ### Microsoft Visual Studio 2017
 
-1. Install a Git client such as [Git for Windows](https://git-scm.com/download/win)
+OpenRW uses [conan](https://conan.io/) to support Microsoft Visual Studio.
 
-2. Install CMake
-  * You can [download any Windows version here](https://cmake.org/download/).
-  * If you use the graphical installer (.msi-File) you should choose one of the ["Add CMake to the system PATH"-options](http://i.imgur.com/mAAId4o.png) for convenience. If you don't do this (or use the version without installer), you'll manually have to add CMake to the `%PATH%` variable if you intend to use the console version. Alternatively, you can use the graphical user-interface for CMake.
+1. Download and install [CMake](https://cmake.org/download/). Add it to `PATH`.
 
-3. Install Boost
-  - Visual Studio 2017 needs version 14.1
-  - **This wiki assumes Boost is installed in `C:\boost`**
-  - You can either build it from source or, the recommended way, install it from binary
-  - Binaries: [32-bit](https://dl.bintray.com/boostorg/release/1.67.0/binaries/boost_1_67_0-msvc-14.1-32.exe) [64-bit](https://dl.bintray.com/boostorg/release/1.67.0/binaries/boost_1_67_0-msvc-14.1-64.exe)
-  - [Sources](https://dl.bintray.com/boostorg/release/1.67.0/source/boost_1_67_0.zip)
+2. Download and install [Python](https://www.python.org/). Add it to `PATH`.
 
-2. Clone the openrw git project from `https://github.com/rwengine/openrw.git`
+3. Install conan (add `--upgrade` to update an existing conan installation):
+```
+pip install --user conan
+```
 
 ## macOS
 Mac users should install Xcode and those packages from Homebrew:
@@ -135,41 +131,18 @@ make
 
 ### Microsoft Visual Studio 2017
 
-*This expects `cmake` in your `%PATH%` or shell environment*
+*This expects `python` and `cmake` in your `%PATH%` or shell environment*
 
-1. Open a command window
-   * This requires `cmake` to be your `%PATH%`
+1. Open a terminal
 
-2. Change the working directory to the checked out `openrw` directory
+2. `cd` to the checked out openrw repository
 
-3. Run the following (setting variables the following variables
-   - For 32-bit Release builds:
+3. Assuming you want to create a Visual Studio Solution at `%SOLPATH%` (replace `%SOLPATH%` with an existing path), run
 ```
-set PLATFORM=win32
-set CONFIGURATION=Release
-set CMAKE_GENERATOR=Visual Studio 15 2017
-set BOOST_ROOT=C:\boost
-set BOOST_VERSION=1.67.0
-set DEP_DIR=C:\dependencies
-set WIN_DEP_NAME=openrw-windows-dependencies
-set WIN_DEP_URL=https://github.com/rwengine/openrw-windows-dependencies
+python scripts/conan/create_vs_solution.py -v 2017 -a x64 "%SOLPATH%"
 ```
-   - For 64-bit Release builds: 
-```
-set PLATFORM=x64
-set CONFIGURATION=Release
-set CMAKE_GENERATOR=Visual Studio 15 2017
-set BOOST_ROOT=C:\boost
-set BOOST_VERSION=1.67.0
-set DEP_DIR=C:\dependencies
-set WIN_DEP_NAME=openrw-windows-dependencies
-set WIN_DEP_URL=https://github.com/rwengine/openrw-windows-dependencies
-```
-4. Run the experimental script to fetch the dependencies, configure and build the project
-```
-ctest -S cmake/ctest/script_experimental.ctest
-```
-5. A Visual Studio 2017 project has been created in the `build\experimental` subdirectory.
+4. A Visual Studio 2017 project has been created at "%SOLPATH%"
+
 ***
 # Additional CMake Build options
 
