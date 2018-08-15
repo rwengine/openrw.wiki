@@ -21,8 +21,8 @@
 
 ## Toni
 
-- [ ] Taking Out The Laundry [```#492```](/rwengine/openrw/issues/492)
-- [ ] The Pick-Up [```#492```](/rwengine/openrw/issues/492)
+- [x] Taking Out The Laundry
+- [x] The Pick-Up
 - [ ] Salvatore's Called A Meeting
 - [x] Triads And Tribulations
 - [ ] Blow Fish
