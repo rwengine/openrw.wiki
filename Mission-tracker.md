@@ -38,8 +38,8 @@
 ## Asuka
 
 - [x] Sayonara Salvatore
-- [ ] Under Surveillance [```#492```](/rwengine/openrw/issues/492)
-- [ ] Paparazzi Purge [```#416```](/rwengine/openrw/issues/416) [```#492```](/rwengine/openrw/issues/492)
+- [ ] Under Surveillance
+- [ ] Paparazzi Purge [```#416```](/rwengine/openrw/issues/416)
 - [x] Payday For Ray
 
 ## Ray
@@ -69,7 +69,7 @@
 
 ## Luigi
 
-- [ ] Pump-Action Pimp [```#492```](/rwengine/openrw/issues/492)
+- [x] Pump-Action Pimp
 - [ ] The Fuzz Ball
 
 ## Joey
