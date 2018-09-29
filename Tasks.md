@@ -38,7 +38,7 @@ See #232 for more info and implement those stubs
 - [ ] Play radio
 - [ ] Allow switching radio station
 - [ ] Play vehicle motor sound effects
-- [ ] Play scripted sound effects
+- [x] Play scripted sound effects
 - [ ] Play ped sound effects
 - [ ] Play audio from chase scene in intro
 
