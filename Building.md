@@ -36,6 +36,20 @@ SDL2 has to be compiled with OpenGL support so add `media-libs/libsdl2 opengl` t
 # dnf install cmake libGL-devel openal-soft-devel ffmpeg-devel bullet-devel glm-devel SDL2-devel boost-devel
 ```
 
+### Other (conan)
+Install conan (add --upgrade if conan has already been installed)
+```
+$ python -m pip install --user conan
+```
+Go to the openrw source directory and create a build directory
+```
+$ cd "$OPENRW_SRC" && mkdir build && cd build
+```
+Download all dependencies using conan
+```
+$ conan install .. -a x86_64
+```
+
 ## Windows
 
 ### MinGW / MSYS
@@ -67,7 +81,7 @@ OpenRW uses [conan](https://conan.io/) to support Microsoft Visual Studio.
 
 3. Install conan (add `--upgrade` to update an existing conan installation):
 ```
-pip install --user conan
+python -m pip install --user conan
 ```
 
 ## macOS
@@ -113,7 +127,17 @@ Open a shell in the OpenRW directory and type:
 mkdir build
 cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
-make
+cmake --build .
+```
+
+## Using conan
+
+```
+mkdir build
+cd build
+conan install .. -a x86_64 -s build_type=Release
+cmake .. -DUSE_CONAN=ON -DCMAKE_BUILD_TYPE=Release
+cmake --build .
 ```
 
 ## Windows
@@ -150,5 +174,7 @@ The default build configuration will only build rwgame. To build other component
 * `BUILD_TESTS` — Build the test suite
 * `BUILD_VIEWER` — Build the Qt GUI for viewing data
 * `ENABLE_SANITIZERS` — Enable selected sanitizers for easier debugging (available: address, undefined, leak, thread)
+* `ENABLE_PROFILING` — Enable profiling at localhost:1138. Browse to that url to see profiling statistics
+* `TEST_COVERAGE` — When using gcc or clang compiler, collect line/function/branch coverage. Run `make lcov` to generate a report.
 
 An up-to-date list of (most) configuration options can be found at https://github.com/rwengine/openrw/blob/master/cmake_options.cmake
