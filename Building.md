@@ -135,7 +135,7 @@ cmake --build .
 ```
 mkdir build
 cd build
-conan install .. -a x86_64 -s build_type=Release
+conan install .. -s arch=x86_64 -s build_type=Release
 cmake .. -DUSE_CONAN=ON -DCMAKE_BUILD_TYPE=Release
 cmake --build .
 ```
