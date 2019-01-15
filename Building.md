@@ -85,7 +85,8 @@ python -m pip install --user conan
 ```
 
 ## macOS
-Mac users should install Xcode and those packages from Homebrew:
+All regular toolchains are supported: Xcode toolchain, gcc and clang.
+Dependencies can be installed using packages from Homebrew:
 ```
 brew install cmake bullet glm ffmpeg sdl2 boost
 ```
