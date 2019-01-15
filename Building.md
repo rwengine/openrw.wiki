@@ -131,6 +131,11 @@ cmake .. -DCMAKE_BUILD_TYPE=Release
 cmake --build .
 ```
 
+Some toolchains, such as `Visual Studio` and `Xcode`, require a configuration type while building:
+```
+cmake --build . --config Release
+```
+
 ## Using conan
 
 ```
