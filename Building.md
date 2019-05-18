@@ -178,9 +178,11 @@ python scripts/conan/create_vs_solution.py -v 2017 -a x64 "%SOLPATH%"
 
 The default build configuration will only build rwgame. To build other components:
 * `BUILD_TESTS` — Build the test suite
-* `BUILD_VIEWER` — Build the Qt GUI for viewing data
+* `BUILD_VIEWER` — Build the Qt GUI for viewing data (also requires the libqt5opengl5-dev package)
 * `ENABLE_SANITIZERS` — Enable selected sanitizers for easier debugging (available: address, undefined, leak, thread)
 * `ENABLE_PROFILING` — Enable profiling at localhost:1138. Browse to that url to see profiling statistics
 * `TEST_COVERAGE` — When using gcc or clang compiler, collect line/function/branch coverage. Run `make lcov` to generate a report.
+
+To use these options, transform them into cmake command line arguments using the `-D<variable-name>=<value>` format. For example `BUILD_TEST` becomes `-DBUILD_TEST=ON`.
 
 An up-to-date list of (most) configuration options can be found at https://github.com/rwengine/openrw/blob/master/cmake_options.cmake
