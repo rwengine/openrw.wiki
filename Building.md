@@ -177,7 +177,7 @@ python scripts/conan/create_vs_solution.py -v 2017 -a x64 "%SOLPATH%"
 # Additional CMake Build options
 
 The default build configuration will only build rwgame. To build other components:
-* `BUILD_TESTS` — Build the test suite (also requires the `libfreetype6-dev` package)
+* `BUILD_TESTS` — Build the test suite
 * `BUILD_VIEWER` — Build the Qt GUI for viewing data (also requires the `libqt5opengl5-dev` package)
 * `ENABLE_SANITIZERS` — Enable selected sanitizers for easier debugging (available: address, undefined, leak, thread)
 * `ENABLE_PROFILING` — Enable profiling at localhost:1138. Browse to that url to see profiling statistics
