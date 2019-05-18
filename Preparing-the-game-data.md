@@ -15,6 +15,10 @@ You can delete all other extracted folders.
 On disc 2 (Play Disc) you'll have an audio folder (which contains the Radio Stations and more files).
 Copy all files from that Audio folder into the extracted audio folder within "App_Executables".
 
+## Virtual machines
+
+When building in a Linux virtual machine running on Windows, it's enough to simply create a shared folder and copy the Windows GTA 3 installation into it.
+
 # Windows
 
 The recommended way to extract the disc for windows is to install the game from disc.
