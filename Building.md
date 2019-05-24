@@ -47,6 +47,7 @@ $ cd "$OPENRW_SRC" && mkdir build && cd build
 ```
 Download all dependencies using conan
 ```
+$ conan remote add bintray https://api.bintray.com/conan/bincrafters/public-conan
 $ conan install .. -s arch=x86_64
 ```
 
