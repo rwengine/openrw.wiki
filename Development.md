@@ -1,4 +1,4 @@
-This page is about using development features build into OpenRW and general development tips.
+This page is about using development features built into OpenRW and general development tips.
 
 *If you want to know how you could help developing OpenRW in general you should check out the [contributing](https://github.com/rwengine/openrw/wiki/Contributing) page instead.*
 
