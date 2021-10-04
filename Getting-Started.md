@@ -26,7 +26,7 @@ objects and their models, and a primitive world viewer. It needs more work to
 be useful for looking inside archives and viewing textures.
 
 # Help & support
-If you need help running openrw please check the subreddit [r/openrw](https://reddit.com/r/openrw) or the IRC channel #openrw on chat.freenode.net. Do not post support issues on GitHub as they will be closed.
+If you need help running openrw please check the subreddit [r/openrw](https://reddit.com/r/openrw) or the IRC channel [#openrw on irc.libera.chat](https://web.libera.chat/#openrw). Do not post support issues on GitHub as they will be closed.
 
 # Contributing or Reporting Issues
 If you would like to contribute features or fixes to OpenRW or report issues, please read the [contributing](Contributing) page for more information.
