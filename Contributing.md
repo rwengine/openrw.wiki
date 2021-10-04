@@ -1,7 +1,7 @@
 # How to Contribute
 If you would like to contribute to OpenRW, there are a few ways to help out.
 
-Please drop into the IRC channel #openrw on chat.freenode.net to discuss any questions about contributing.
+Please drop into the IRC channel [#openrw on irc.libera.chat](https://web.libera.chat/#openrw) to discuss any questions about contributing.
 
 # Contributing without writing code
 
