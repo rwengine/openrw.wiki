@@ -115,6 +115,15 @@ git clone --recursive https://github.com/rwengine/openrw.git openrw
 
 *Note that you must use the `recursive` option to also clone the submodules.*
 
+If building failed as in https://github.com/rwengine/openrw/issues/739 you can try following commands after git clone.
+
+```
+cd ./openrw
+git submodule init
+git submodule update
+
+```
+
 ## Source Package
 
 Alternatively, you can [download the latest source code package](https://github.com/rwengine/openrw/archive/master.zip).
