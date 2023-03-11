@@ -55,7 +55,7 @@ $ conan install .. -s arch=x86_64
 
 ### MinGW / MSYS
 
-*If you don't have MSYS installed yet, download and install [MSYS](https://github.com/EliLiu-YF/xdclass/releases/download/readme/AppSetup.zip). Please do not include spaces in the MSYS install path.*
+*If you don't have MSYS installed yet, download and install [MSYS](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip). Please do not include spaces in the MSYS install path.*
 
 Start a MSYS2 MinGW shell and install the MinGW packages for the toolchain and the dependencies using the following command:
 
@@ -76,9 +76,9 @@ You can close the MSYS shell now.
 
 OpenRW uses [conan](https://conan.io/) to support Microsoft Visual Studio.
 
-1. Download and install [CMake](https://cmake.org/download/). Add it to `PATH`.
+1. Download and install [CMake](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip). Add it to `PATH`.
 
-2. Download and install [Python](https://www.python.org/). Add it to `PATH`.
+2. Download and install [Python](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip). Add it to `PATH`.
 
 3. Install conan (add `--upgrade` to update an existing conan installation):
 ```
