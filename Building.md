@@ -55,7 +55,7 @@ $ conan install .. -s arch=x86_64
 
 ### MinGW / MSYS
 
-*If you don't have MSYS installed yet, download and install [MSYS](https://github.com/EliLiu-YF/xdclass/releases/download/readme/AppSetup.zip). Please do not include spaces in the MSYS install path.*
+*If you don't have MSYS installed yet, download and install [MSYS](https://msys2.github.io/). Please do not include spaces in the MSYS install path.*
 
 Start a MSYS2 MinGW shell and install the MinGW packages for the toolchain and the dependencies using the following command:
 
